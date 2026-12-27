@@ -1,0 +1,39 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: store-sales-pipeline
+assumptions:
+  - id: calendar
+    value: "Ingestion plan 4 October 2027, sources moved until the end of October 2028; decision record 22 November 2027; history rewritten 4 and 5 December, switch on Monday 6 December, finance finds 1,184 euros on 20 December, rewrite over the weekend of 8 and 9 January 2028, amendment 10 January 2028; firmware with three decimals 14 March 2028, second amendment 20 March 2028; worst unannounced break in February 2028; contract in force 2 May 2028, version 2 on 4 September 2028, version 3 on 8 January 2029, rounding change found 12 March 2029, version 4 on 2 April 2029; consent complaint 18 July 2028; plan version 1.1 on 14 August 2028"
+    used_in: [case, adr, migration-plan, interface-spec]
+    why: "The handbook gives durations and months counted from the start (two weeks, three months, the tenth month, the eleventh month) and no dates. The start in October 2027 follows the lakehouse build of September 2027 in the data architecture examples."
+    status: proposed
+  - id: later-dates
+    value: "Documents dated 2028 and 2029 use the standards and products known in December 2026"
+    used_in: [case, adr, migration-plan, interface-spec]
+    why: "The story of the handbook lasts longer than the calendar of its first edition."
+    status: proposed
+  - id: targets
+    value: "Sales history under 1 TB and a month query under one minute; at most two ingestion incidents a month"
+    used_in: [case, adr, migration-plan]
+    why: "The handbook gives the results (0.35 TB, 40 seconds, two incidents) and not the targets."
+    status: proposed
+  - id: layout-details
+    value: "Files of 256 to 512 MB; sort order store, then product; decimals rounded half up to two places; Zstandard level 3; 13 engineer-days split into nine for the layout and four for the parser; one month of test data, September 2027"
+    used_in: [adr]
+    why: "The handbook gives the sizes of the three options for one month, the 13 engineer-days, the 31 hours, the 42 tests, the decimal precision and scale, and the results. The level of the codec, the file size and the test month are ours."
+    status: proposed
+  - id: waves
+    value: "Five waves: pilot of 12 sources (October-November 2027), databases (December 2027-April 2028), file feeds (February-June 2028), interfaces and software services (May-September 2028), event streams and the last sources (August-October 2028); engineer-days per wave; owners per wave"
+    used_in: [migration-plan]
+    why: "The handbook gives 13 months, about 520 engineer-days, the four kinds of source and their numbers. The waves and their dates are ours."
+    status: proposed
+  - id: consent-details
+    value: "Complaint on 18 July 2028; correction the same day; seven other connectors checked by 4 August, four with gaps; the newsletter of 20 July built from corrected data"
+    used_in: [case, migration-plan]
+    why: "The handbook gives the tenth month, the three weeks, the 2,870 records, about 600 withdrawals, the 30-minute overlap and the seven and four connectors. The dates and the newsletter detail are ours."
+    status: proposed
+  - id: contract-fields
+    value: "Topic names store-sales.v1 to v4; field names; the cashier field made optional by self-checkout as the reason for version 2; the tax change in one country as a split of one tax amount into two; the 14 consumers' declared fields; rounding to the cent with half-up at line level until version 4"
+    used_in: [interface-spec]
+    why: "The handbook gives the 14 consumers, the freshness promise, the 90-day overlap, the two versioned changes (self-checkout fields and a new tax structure for one country) and the rounding change from line to basket. Names and the exact field rules are ours."
+    status: proposed

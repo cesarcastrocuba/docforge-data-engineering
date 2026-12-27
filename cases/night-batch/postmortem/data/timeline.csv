@@ -1,0 +1,17 @@
+time,event,source
+2028-04-11T15:00:00+02:00,"The new stock snapshot graph passes review; it reads the warehouse management replica, and its backfill of 90 daily intervals is planned for ""after the first runs""",Pull request
+2028-04-17T23:30:00+02:00,The stock snapshot graph runs its first nightly interval without problems,Run history
+2028-04-18T05:30:00+02:00,"An engineer starts the backfill of 90 days and goes on a morning break; the graph has no concurrency limit, and the orchestrator starts all 90 intervals",Run history
+2028-04-18T05:34:00+02:00,"90 heavy queries run on the replica; its replication falls behind",Database monitoring
+2028-04-18T05:48:00+02:00,"The primary starts to wait for the replica under load, as configured years earlier; write latency rises from milliseconds to seconds",Database monitoring
+2028-04-18T06:00:00+02:00,The morning shift starts in the distribution center; hand scanners begin to time out,Warehouse incident channel
+2028-04-18T06:20:00+02:00,The warehouse team opens an incident,Warehouse incident channel
+2028-04-18T06:38:00+02:00,"The warehouse team traces the load to 90 sessions of one service account on the replica",Warehouse incident channel
+2028-04-18T06:40:00+02:00,"The warehouse team kills the sessions; the orchestrator retries 14 intervals, which are killed again at 06:44",Database monitoring
+2028-04-18T06:45:00+02:00,Write latency on the primary is back to normal; scanners had recovered from about 06:40 as the load fell,Warehouse incident channel
+2028-04-18T07:10:00+02:00,"The data team learns of the incident from the warehouse team's channel and pauses the graph",Data platform channel
+2028-04-18T07:15:00+02:00,The engineer returns from the break and joins the incident,Data platform channel
+2028-04-18T14:00:00+02:00,"About 300 store deliveries have left late; the backfill is cleared with the reason ""incident""",Warehouse incident channel
+2028-04-20T10:00:00+02:00,Joint review with the warehouse team,Minutes
+2028-04-25T08:00:00+02:00,"Pools for operational sources, a default backfill concurrency of two and the window rule are active",Release record
+2028-04-29T22:00:00+02:00,"The backfill runs again in the agreed window, 22:00 to 04:00, two intervals at a time, through the warehouse replica pool; it finishes on the third night, 2 May at 03:40",Run history

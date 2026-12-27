@@ -1,3 +1,312 @@
 # Sources the example documents cite with [@id]. One registry for the repository,
 # with ids prefixed by case.
-sources: []
+sources:
+  - id: till-handbook-2-2
+    title: "Data Engineering Handbook, Section 2.2: Parquet and ORC"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch02-data-formats-serialization.qmd"
+  - id: till-handbook-2-3
+    title: "Data Engineering Handbook, Section 2.3: Avro, Protocol Buffers and JSON"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch02-data-formats-serialization.qmd"
+  - id: till-handbook-2-4
+    title: "Data Engineering Handbook, Section 2.4: Compression and Encoding"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch02-data-formats-serialization.qmd"
+  - id: till-handbook-2-6
+    title: "Data Engineering Handbook, Section 2.6: Worked Example — Shrinking the Sales Files"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch02-data-formats-serialization.qmd"
+  - id: till-assumptions
+    title: "The cent that came back: illustrative assumptions (cases/store-sales-pipeline/assumptions.yaml)"
+    publisher: "DocForge data engineering examples"
+    date: "2026-12-27"
+  - id: till-handbook-1-4
+    title: "Data Engineering Handbook, Section 1.4: Roles and Team Topologies"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch01-data-engineering-foundations.qmd"
+  - id: till-handbook-1-6
+    title: "Data Engineering Handbook, Section 1.6: Worked Example — The Data Team of the Retailer"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch01-data-engineering-foundations.qmd"
+  - id: till-handbook-5-2
+    title: "Data Engineering Handbook, Section 5.2: Change Data Capture in Practice"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch05-ingestion.qmd"
+  - id: till-handbook-5-3
+    title: "Data Engineering Handbook, Section 5.3: Files and APIs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch05-ingestion.qmd"
+  - id: till-handbook-5-4
+    title: "Data Engineering Handbook, Section 5.4: Landing Zones and Raw Storage"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch05-ingestion.qmd"
+  - id: till-handbook-5-5
+    title: "Data Engineering Handbook, Section 5.5: Idempotency and Reprocessing"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch05-ingestion.qmd"
+  - id: till-handbook-5-6
+    title: "Data Engineering Handbook, Section 5.6: Worked Example — Ingesting Two Hundred Sources"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch05-ingestion.qmd"
+  - id: till-handbook-12-1
+    title: "Data Engineering Handbook, Section 12.1: What a Contract Holds"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch12-data-contracts-in-code.qmd"
+  - id: till-handbook-12-2
+    title: "Data Engineering Handbook, Section 12.2: Contracts in Continuous Integration"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch12-data-contracts-in-code.qmd"
+  - id: till-handbook-12-3
+    title: "Data Engineering Handbook, Section 12.3: Breaking Changes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch12-data-contracts-in-code.qmd"
+  - id: till-handbook-12-4
+    title: "Data Engineering Handbook, Section 12.4: Duties of Producers and Consumers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch12-data-contracts-in-code.qmd"
+  - id: till-handbook-12-6
+    title: "Data Engineering Handbook, Section 12.6: Worked Example — A Contract for Store Sales"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch12-data-contracts-in-code.qmd"
+  - id: night-handbook-1-4
+    title: "Data Engineering Handbook, Section 1.4: Roles and Team Topologies"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch01-data-engineering-foundations.qmd"
+  - id: night-handbook-7-5
+    title: "Data Engineering Handbook, Section 7.5: Hadoop Workloads Today"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch07-distributed-processing-spark-hadoop.qmd"
+  - id: night-handbook-7-6
+    title: "Data Engineering Handbook, Section 7.6: Worked Example — A Job that Took Nine Hours"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch07-distributed-processing-spark-hadoop.qmd"
+  - id: night-handbook-9-1
+    title: "Data Engineering Handbook, Section 9.1: Directed Graphs and Schedulers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch09-orchestration-and-workflows.qmd"
+  - id: night-handbook-9-3
+    title: "Data Engineering Handbook, Section 9.3: Dependencies and Backfills"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch09-orchestration-and-workflows.qmd"
+  - id: night-handbook-9-4
+    title: "Data Engineering Handbook, Section 9.4: Failure Handling and Retries"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch09-orchestration-and-workflows.qmd"
+  - id: night-handbook-9-6
+    title: "Data Engineering Handbook, Section 9.6: Worked Example — Untangling the Night Batch"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch09-orchestration-and-workflows.qmd"
+  - id: night-handbook-23-2
+    title: "Data Engineering Handbook, Section 23.2: Retiring Legacy ETL"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch23-evolving-data-platforms.qmd"
+  - id: night-handbook-23-6
+    title: "Data Engineering Handbook, Section 23.6: Worked Example — Retiring the Old ETL Tool"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch23-evolving-data-platforms.qmd"
+  - id: night-assumptions
+    title: "Nothing failed, everything was late: illustrative assumptions (cases/night-batch/assumptions.yaml)"
+    publisher: "DocForge data engineering examples"
+    date: "2026-12-27"
+  - id: price-handbook-6-3
+    title: "Data Engineering Handbook, Section 6.3: Incremental Models"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch06-transformation-and-elt.qmd"
+  - id: price-handbook-6-6
+    title: "Data Engineering Handbook, Section 6.6: Worked Example — Rebuilding the Margin Model"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch06-transformation-and-elt.qmd"
+  - id: price-handbook-11-2
+    title: "Data Engineering Handbook, Section 11.2: Expectations and Assertions"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch11-data-testing-and-quality-engineering.qmd"
+  - id: price-handbook-11-4
+    title: "Data Engineering Handbook, Section 11.4: Quarantine and Circuit Breakers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch11-data-testing-and-quality-engineering.qmd"
+  - id: price-handbook-11-6
+    title: "Data Engineering Handbook, Section 11.6: Worked Example — The Day Prices Doubled"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch11-data-testing-and-quality-engineering.qmd"
+  - id: price-handbook-19-1
+    title: "Data Engineering Handbook, Section 19.1: Continuous Integration and Delivery for Data"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch19-dataops-delivery-observability-and-cost.qmd"
+  - id: price-handbook-19-2
+    title: "Data Engineering Handbook, Section 19.2: Environments and Test Data"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch19-dataops-delivery-observability-and-cost.qmd"
+  - id: price-handbook-19-4
+    title: "Data Engineering Handbook, Section 19.4: Incidents and On-Call"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch19-dataops-delivery-observability-and-cost.qmd"
+  - id: price-handbook-19-6
+    title: "Data Engineering Handbook, Section 19.6: Worked Example — From Weekly Releases to Daily"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch19-dataops-delivery-observability-and-cost.qmd"
+  - id: price-assumptions
+    title: "Every value check passed: illustrative assumptions (cases/price-pipeline/assumptions.yaml)"
+    publisher: "DocForge data engineering examples"
+    date: "2026-12-27"
+  - id: keys-handbook-3-2
+    title: "Data Engineering Handbook, Section 3.2: SQL Well Written"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch03-working-with-databases-from-code.qmd"
+  - id: keys-handbook-3-4
+    title: "Data Engineering Handbook, Section 3.4: Schema Migrations"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch03-working-with-databases-from-code.qmd"
+  - id: keys-handbook-3-6
+    title: "Data Engineering Handbook, Section 3.6: Worked Example — A Migration without Downtime"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch03-working-with-databases-from-code.qmd"
+  - id: keys-handbook-4-1
+    title: "Data Engineering Handbook, Section 4.1: Dimensional Models Built"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch04-data-modeling-in-practice.qmd"
+  - id: keys-handbook-4-2
+    title: "Data Engineering Handbook, Section 4.2: Slowly Changing Dimensions"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch04-data-modeling-in-practice.qmd"
+  - id: keys-handbook-4-4
+    title: "Data Engineering Handbook, Section 4.4: Wide Tables and One Big Table"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch04-data-modeling-in-practice.qmd"
+  - id: keys-handbook-4-6
+    title: "Data Engineering Handbook, Section 4.6: Worked Example — Building the Sales Star"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch04-data-modeling-in-practice.qmd"
+  - id: keys-handbook-15-4
+    title: "Data Engineering Handbook, Section 15.4: Semantic Layers and Metrics in Code"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch15-serving-data.qmd"
+  - id: keys-handbook-15-6
+    title: "Data Engineering Handbook, Section 15.6: Worked Example — Metrics that Agree"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch15-serving-data.qmd"
+  - id: keys-assumptions
+    title: "Bananas with the targets of a garden hose: illustrative assumptions (cases/keys-and-definitions/assumptions.yaml)"
+    publisher: "DocForge data engineering examples"
+    date: "2026-12-27"
+  - id: erase-handbook-16-4
+    title: "Data Engineering Handbook, Section 16.4: Deletion Requests in Pipelines"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch16-privacy-engineering-in-pipelines.qmd"
+  - id: erase-handbook-16-6
+    title: "Data Engineering Handbook, Section 16.6: Worked Example — Erasing a Customer Everywhere"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch16-privacy-engineering-in-pipelines.qmd"
+  - id: erase-handbook-17-2
+    title: "Data Engineering Handbook, Section 17.2: Envelope Encryption with Key Services"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch17-encryption-and-secrets-in-data-code.qmd"
+  - id: erase-handbook-17-5
+    title: "Data Engineering Handbook, Section 17.5: Key Rotation in Practice"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch17-encryption-and-secrets-in-data-code.qmd"
+  - id: erase-handbook-17-6
+    title: "Data Engineering Handbook, Section 17.6: Worked Example — Rotating the Lake's Keys"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch17-encryption-and-secrets-in-data-code.qmd"
+  - id: erase-handbook-18-4
+    title: "Data Engineering Handbook, Section 18.4: Restore Drills"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch18-backup-restore-and-recovery-drills.qmd"
+  - id: erase-handbook-18-5
+    title: "Data Engineering Handbook, Section 18.5: Recovering Pipelines after an Incident"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch18-backup-restore-and-recovery-drills.qmd"
+  - id: erase-handbook-18-6
+    title: "Data Engineering Handbook, Section 18.6: Worked Example — The Quarterly Restore Drill"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch18-backup-restore-and-recovery-drills.qmd"
+  - id: erase-assumptions
+    title: "A restore is a time machine: illustrative assumptions (cases/erase-rotate-restore/assumptions.yaml)"
+    publisher: "DocForge data engineering examples"
+    date: "2026-12-27"
+  - id: proc-handbook-21-4
+    title: "Data Engineering Handbook, Section 21.4: Indexers and Push Interfaces"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch21-building-ingestion-for-retrieval.qmd"
+  - id: proc-handbook-21-5
+    title: "Data Engineering Handbook, Section 21.5: Fresh and Permissioned Indexes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch21-building-ingestion-for-retrieval.qmd"
+  - id: proc-handbook-21-6
+    title: "Data Engineering Handbook, Section 21.6: Worked Example — Feeding the Store Procedures Index"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch21-building-ingestion-for-retrieval.qmd"
+  - id: proc-handbook-22-3
+    title: "Data Engineering Handbook, Section 22.3: Re-Indexing and Embedding Model Changes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch22-working-with-vector-and-search-stores.qmd"
+  - id: proc-handbook-22-4
+    title: "Data Engineering Handbook, Section 22.4: Testing Retrieval"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch22-working-with-vector-and-search-stores.qmd"
+  - id: proc-handbook-22-6
+    title: "Data Engineering Handbook, Section 22.6: Worked Example — Changing the Embedding Model"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-27"
+    url: "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch22-working-with-vector-and-search-stores.qmd"
+  - id: proc-assumptions
+    title: "An index that remembers what was withdrawn: illustrative assumptions (cases/procedures-index/assumptions.yaml)"
+    publisher: "DocForge data engineering examples"
+    date: "2026-12-27"

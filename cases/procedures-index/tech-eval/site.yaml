@@ -1,0 +1,6 @@
+summary: "Which embedding model should replace the one its provider will retire in eight months: three candidates measured on 300 judged questions in five languages, and a recommendation driven by the weakest language."
+section: "22.3, 22.4, 22.6"
+shows:
+  - "A test set that grew from 120 to 300 questions and changed the baseline"
+  - "Recall in the weakest language weighed apart from the average"
+  - "Re-embedding cost and time counted in the choice"

@@ -1,0 +1,8 @@
+id,name,strategy,wave,depends_on,complexity,owner,target
+EM-01,"Index B with the same schema, 1,024 dimensions, for Candidate A",replatform,1,,low,Search specialist,"Empty index with permission fields and model version"
+EM-02,"Start marker recorded; dual writes of every change to indexes A and B",refactor,1,EM-01,medium,Data engineers,"Every change after the marker written to both, each with its own model"
+EM-03,"Full re-embedding of about 410,000 passages into index B",replatform,2,EM-02,medium,Data engineers,"About 5 hours; counts match index A"
+EM-04,"Evaluation on index B: test set and role tests",retain,3,EM-03,medium,Search specialist,"Recall at 10 at least 0.86 on 300 questions; 0 unauthorized passages"
+EM-05,"Query embedding service configured for Candidate A on all instances",refactor,4,EM-04,medium,Assistant team,"Every instance reports the new model version (check added in 1.1)"
+EM-06,"Alias switched from A to B",refactor,4,EM-05,low,Search specialist,"No downtime; rollback is a switch back"
+EM-07,"Dual writes stopped and index A removed after two weeks",retire,5,EM-06,low,Search specialist,"Index A deleted; current model's cache cleared"

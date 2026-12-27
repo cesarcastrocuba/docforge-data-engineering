@@ -1,0 +1,34 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: price-pipeline
+assumptions:
+  - id: calendar
+    value: "Price incident Wednesday 22 March 2028, 09:10 to 11:50; postmortem 5 April, final 12 May 2028; scenarios 28 April 2028; breaker live 8 May 2028; margin model rebuilt February to June 2028 with its backfill on three weekends in March, live 3 July 2028; quarter July to September closed in October 2028 and restated on 19 October; delivery project June to October 2028, readiness review 28 July, automatic deployment from 1 August 2028; shared macro break 13 September 2028; new country 6 February 2029; scenarios version 2.0 on 26 February 2029; measures after a year in May 2029"
+    used_in: [case, postmortem, quality-scenarios, readiness]
+    why: "The handbook gives a Wednesday, months counted from the start (the fourth month, the tenth month, the first quarterly close) and no dates. The budget year from October to September follows the AI governance examples."
+    status: proposed
+  - id: later-dates
+    value: "Documents dated 2028 and 2029 use the standards and products known in December 2026"
+    used_in: [case, postmortem, quality-scenarios, readiness]
+    why: "The story of the handbook lasts longer than the calendar of its first edition."
+    status: proposed
+  - id: targets
+    value: "No price fault in the web shop; detection under 15 minutes; change failure rate under 8%; merge to production under an hour"
+    used_in: [case, quality-scenarios, readiness]
+    why: "The handbook gives the results (0 faults, under 15 minutes, about 6%, about 20 minutes) and not the targets."
+    status: proposed
+  - id: incident-details
+    value: "Times of 22 March 2028 except the duration; the country; the split of the 214 orders into 151 kept at the correct price and 63 cancelled with a voucher; the voucher amounts (50 and 150 euros) and the split of the 31,000 euros; the reading that customers were charged the correct price, not the double one; three complaints between 11:05 and 11:35"
+    used_in: [postmortem]
+    why: "The handbook gives the Wednesday morning, 11,800 variants, 2 hours 40 minutes, three complaints, 214 orders, honored or cancelled with a voucher, and about 31,000 euros."
+    status: proposed
+  - id: scenario-values
+    value: "Response measures and test frequencies of the quality scenarios beyond the handbook's thresholds; the importance and difficulty ratings"
+    used_in: [quality-scenarios]
+    why: "The handbook gives the breaker rule (more than 2% of prices moving by more than 30%), the uniqueness check, the 0.1% margin tolerance, the cost-total test and the monthly full refresh."
+    status: proposed
+  - id: readiness-evidence
+    value: "Evidence lines, owners and due dates of the readiness checklist; the conditions of the go decision"
+    used_in: [readiness]
+    why: "The handbook describes the outcome of the delivery change and its first failure; the review that preceded it is ours."
+    status: proposed

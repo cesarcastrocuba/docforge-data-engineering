@@ -1,0 +1,6 @@
+summary: "The contract of the store sales events, read by 14 consumers: schema in the registry, semantics for every amount, declared fields and 90-day overlaps, and the major version written after a rounding change passed every check."
+section: "2.3, 12.1, 12.2, 12.3, 12.4, 12.6"
+shows:
+  - "A contract whose semantic part is longer than its schema"
+  - "Consumer declarations that turn unknown dependencies into named ones"
+  - "A change that broke no check and still changed margin"

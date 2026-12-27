@@ -1,0 +1,29 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: keys-and-definitions
+assumptions:
+  - id: calendar
+    value: "Sales model built from 2 October 2027 in 11 weeks; data architecture 15 December 2027; live 17 January 2028; product dimension rebuilt Sunday 14 May 2028, planners report Monday 15 May; version 1.1 on 31 May 2028; old sales tables retired by July 2028; net sales project July to October 2028, decision record 14 July 2028, layer live 6 November 2028; deposit difference at the third monthly reconciliation, January 2029; marketplace dashboard from 8 January to 19 February 2029; amendment 1 March 2029; address change from 21 August 2028, readers switched by 29 September, old column no longer written and dropped in one release on Tuesday 3 October 2028; plan version 1.1 on 16 October 2028"
+    used_in: [case, data-architecture, adr, migration-plan]
+    why: "The handbook gives durations and months counted from the start (the fifth month, the third month, the seventh month, a Tuesday) and no dates. The go-live on 17 January 2028 comes from the data architecture examples."
+    status: proposed
+  - id: later-dates
+    value: "Documents dated 2028 and 2029 use the standards and products known in December 2026"
+    used_in: [case, data-architecture, adr, migration-plan]
+    why: "The story of the handbook lasts longer than the calendar of its first edition."
+    status: proposed
+  - id: model-details
+    value: "Column names, hash function (SHA-256 over source, natural key and valid-from, truncated to 16 bytes), the list of outbound extracts and their consumers, the 3% join cost of longer keys"
+    used_in: [data-architecture]
+    why: "The handbook gives the star, its five dimensions and sizes, hash keys from source, natural key and valid-from time, and the rule that surrogate keys stay inside the platform."
+    status: proposed
+  - id: metric-details
+    value: "Names of the three reports' owners; the three workshops' dates; the metric file layout; the scan rule for dashboard formulas"
+    used_in: [adr]
+    why: "The handbook gives the four definitions, the chosen one, the three metrics, 120 governed metrics after a year, 72% of views, 0.05% reconciliation, the marketplace formula with tax and the two-day path."
+    status: proposed
+  - id: reader-inventory
+    value: "Names of the readers and their sources, the statement statistics query, the three further unknown readers found (a stock report, a carrier script and an old export)"
+    used_in: [migration-plan]
+    why: "The handbook gives the four known readers, the fraud job with a shared read-only user, the 1,140 euros, the 30-day statement check and that three more unknown readers surfaced."
+    status: proposed

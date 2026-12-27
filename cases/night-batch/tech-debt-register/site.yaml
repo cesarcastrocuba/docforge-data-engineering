@@ -1,0 +1,6 @@
+summary: "What the orchestration move and the Hadoop switch-off left behind, priced in engineer-days, with the old ETL tool at the top and a class of debt that never fails: jobs that only finish late."
+section: "1.6, 7.4, 7.6, 9.4, 23.1, 23.2"
+shows:
+  - "Debt found in postmortems written into a register with an owner and a cost"
+  - "A license converted into interest so that it competes with code debt on one scale"
+  - "Repaid items kept in the register as evidence of how debt arises"

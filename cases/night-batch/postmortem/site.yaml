@@ -1,0 +1,6 @@
+summary: "A backfill of 90 days started 90 heavy queries at once on a replica of the warehouse management database, and the distribution center's morning picking started 40 minutes late."
+section: "9.3, 9.4, 9.6"
+shows:
+  - "A failure that started in the data platform and was felt in a warehouse"
+  - "A database setting chosen for safety that turned a replica's trouble into the primary's"
+  - "Limits that become the default, so that the safe way needs no decision"

@@ -1,0 +1,6 @@
+summary: "Eleven quality scenarios for the price pipeline and the margin model, each with a test, rewritten twice: once when margin froze its costs, once when a breaker could not tell a change from a beginning."
+section: "6.3, 6.4, 6.6, 11.1, 11.2, 11.4, 11.6"
+shows:
+  - "Scenarios that test a whole run, not only single values"
+  - "A lookback that must cover every input, written as a measurable scenario"
+  - "A breaker's false openings treated as a quality attribute of their own"

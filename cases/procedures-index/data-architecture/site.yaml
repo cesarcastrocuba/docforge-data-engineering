@@ -1,0 +1,6 @@
+summary: "What the store procedures index holds, from 38,000 documents to 410,000 passages with permissions and a model version, and the version written after a withdrawn refrigeration procedure kept answering."
+section: "21.1, 21.4, 21.5, 21.6"
+shows:
+  - "Passages that carry their permissions, model version and source version"
+  - "Freshness measured per change type against a 15-minute objective"
+  - "Scope rules: what is no longer valid leaves the index"

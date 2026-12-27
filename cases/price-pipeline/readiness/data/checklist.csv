@@ -1,0 +1,16 @@
+id,pillar,question,status,risk,evidence,owner,due
+OE-01,operational-excellence,Does every pull request run lint; unit tests and contract checks before merge?,met,high,"Required checks on all 2,400 models since 3 July 2028; 41 pull requests blocked in July",Head of the data platform,
+OE-02,operational-excellence,Are changed models built on a branch of production tables with a comparison in the pull request?,met,high,Branch per pull request cloned from the production catalog; row counts and column summaries posted since 10 July 2028,Platform engineers,
+OE-03,operational-excellence,Does the branch build include every model a change can reach?,partial,high,Selection by changed files only; models that use a changed macro or shared code are not built,Platform engineers,2028-09-30
+OE-04,operational-excellence,Do customer-facing and finance tables release blue-green with checks after release?,met,high,Price; margin and finance tables switch by alias after post-release checks; tested on 18 July,Commercial data engineer,
+OE-05,operational-excellence,Do breaking contract changes and regulated reports still need an owner's approval?,met,high,Approval rule in the repository settings for 12 contract files and 9 regulated reports,Head of the data platform,
+OE-06,operational-excellence,Is on-call paged on symptoms of critical data sets rather than on task failures?,partial,medium,Pages for 60 critical data sets live; about 60 alerts a night still sent as tickets during the change,Data on-call lead,2028-08-31
+SE-01,security,Do branch builds read production data only through the requester's own access?,met,high,Branches inherit column and row security from the catalog; tested with a role without access to the customer table,Security architecture,
+SE-02,security,Are deployment credentials short-lived and separate from engineers' accounts?,met,medium,Deployment identity per environment with 1-hour tokens,Platform engineers,
+RE-01,reliability,Can any deployed change be rolled back in under 30 minutes?,met,high,Revert of a merged change redeploys in about 20 minutes; drill on 21 July: 18 minutes,Platform engineers,
+RE-02,reliability,Is the price breaker in place before automatic deployment of the price pipeline?,met,high,Breaker live since 8 May 2028; replay of the run of 22 March stops publication,Commercial data engineer,
+RE-03,reliability,Is shared code owned and tested like a product?,partial,high,The date and currency library is a platform product since May; 14 shared macros have no owner,Head of the data platform,2028-09-30
+PE-01,performance-efficiency,Does a change reach production within an hour of merge?,met,medium,Median 20 minutes in the July pilot with two domains,Platform engineers,
+CO-01,cost-optimization,Is the cost of branch builds known and limited?,met,medium,"About 4,000 euros a month estimated; branches expire after 7 days",Platform engineers,
+CO-02,cost-optimization,Do pull requests show the expected change in compute cost?,not-met,low,Cost tags exist; estimates in pull requests planned for the second half of the year,Platform engineers,2028-12-31
+SU-01,sustainability,Are idle branch clusters stopped automatically?,met,low,Auto-suspend after 10 minutes,Platform engineers,

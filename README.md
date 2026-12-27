@@ -21,10 +21,18 @@ The [library](https://cesarcastrocuba.github.io/handbooks-hub/) lists the handbo
 
 ## Cases
 
-The cases are being written; this table lists each one as it is merged.
-
 | Case | The question | Documents |
 | --- | --- | --- |
+| [The cent that came back](cases/store-sales-pipeline/case.md) | How does a sale keep its value from the till to the fourteenth consumer? | Decision record, migration plan, interface specification |
+| [Nothing failed, everything was late](cases/night-batch/case.md) | How do you move work that nobody fully knows, without moving its failures with it? | Migration plan, postmortem, technical debt register |
+| [Every value check passed](cases/price-pipeline/case.md) | How do you test data whose faults you cannot list in advance? | Postmortem, quality scenarios, readiness review |
+| [Bananas with the targets of a garden hose](cases/keys-and-definitions/case.md) | Who else depends on what we change? | Data architecture, decision record, migration plan |
+| [A restore is a time machine](cases/erase-rotate-restore/case.md) | How do you prove that something is gone, that a key change breaks nothing, and that a backup comes back? | Low-level design, exercise plan, migration plan |
+| [An index that remembers what was withdrawn](cases/procedures-index/case.md) | How does an index stay fresh, permissioned and right about what no longer applies? | Data architecture, technology evaluation, migration plan |
+
+Each case folder holds the brief (`case.md`), the figures it assumes (`assumptions.yaml`) and one
+folder per document. Facts come from the handbook's worked examples and are cited to their section;
+everything the handbook does not give is marked as assumed.
 
 ## Build
 

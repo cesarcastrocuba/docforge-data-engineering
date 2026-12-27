@@ -1,0 +1,9 @@
+id,action,type,priority,owner,due,status,ticket
+NB-PM-01,"Give every graph that reads an operational source a pool for that source, with slots agreed with its owner; verified when a graph without a pool fails its deployment",prevent,p0,Orchestration product lead,2028-04-25,done,DPL-412
+NB-PM-02,"Set the default backfill concurrency to two and require a reason in the run history; verified by a test backfill that asks for 90 and receives two",prevent,p0,Orchestration product lead,2028-04-25,done,DPL-413
+NB-PM-03,"Allow backfills of operational sources only in a window outside business hours and with a note in the source owner's channel; verified by the orchestrator refusing a start at 05:30",prevent,p0,Orchestration product lead,2028-04-25,done,DPL-414
+NB-PM-04,"Review the replica setting that makes the primary wait for the replica under load, and change it; verified by a load test on the replica with the primary's latency recorded",prevent,p1,Warehouse operations manager,2028-05-31,open,WMS-207
+NB-PM-05,"Send alerts of the platform's service accounts on operational databases to the data team's on-call as well; verified with a planted alert",detect,p1,Head of the data platform,2028-05-15,open,DPL-415
+NB-PM-06,"Write the runbook for backfills: reason, window, pool, concurrency, who to tell, how to stop; verified by a new engineer running a backfill from it alone",process,p1,Engineer who started the backfill,2028-05-12,open,DPL-416
+NB-PM-07,"Give each graph's service account the name of the graph, not a shared name; verified by listing sessions on the replica",detect,p1,Orchestration product lead,2028-05-31,open,DPL-417
+NB-PM-08,"Add the warehouse team as reviewer of every graph that reads its systems",process,p1,Orchestration product lead,2028-05-08,open,DPL-418

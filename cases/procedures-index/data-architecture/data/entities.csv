@@ -1,0 +1,8 @@
+entity,domain,owner,steward,classification,system_of_record,retention,quality_dimensions
+Source document,Store operations,Procedure owner,Search specialist,internal,"Shared drives and document management system",As the source keeps it,"Timeliness; Validity"
+Passage,Store operations,Head of store operations,Data engineers,internal,Procedures index,Until its document leaves scope,"Completeness; Consistency"
+Permission set,Platform,Governance office,Data engineers,confidential,"Drive and document system access lists, resolved by the identity provider",As long as a passage refers to it,"Accuracy; Timeliness"
+Embedding model version,Platform,Search specialist,Search specialist,internal,Model registry,Until no index uses it,"Consistency"
+Index and alias,Platform,Search specialist,Search specialist,internal,Search service,Old index two weeks after a switch,"Availability"
+Ingestion run,Platform,Data engineers,Data engineers,internal,Lineage store,Six years,"Completeness"
+Test question,Store operations,Head of store operations,Search specialist,internal,Test set repository,Kept while the assistant runs,"Accuracy"

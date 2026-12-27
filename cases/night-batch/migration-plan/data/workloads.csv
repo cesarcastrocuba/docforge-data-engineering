@@ -1,0 +1,10 @@
+id,name,strategy,wave,depends_on,complexity,owner,target
+NB-01,"55 jobs without owner after 60 days' notice",retire,1,,low,Orchestration product lead,"Switched off; about 7% of compute saved"
+NB-02,"Dependency graph from query logs: 410 jobs, 1,180 dependencies",refactor,1,,high,Orchestration product lead,"Every dependency confirmed by an owner or retired with its job"
+NB-03,"Platform and reference data: calendars, stores, products (6 graphs)",refactor,1,NB-02,medium,Orchestration product lead,"Data-dependency triggers; parallel run two weeks"
+NB-04,"Finance: sales and cost facts, closing extracts (12 graphs)",refactor,2,NB-03,high,Finance data engineers,"Outputs equal to the cent for two weeks; signed by the finance controller"
+NB-05,"Merchandising: prices, promotions, assortment (11 graphs)",refactor,3,NB-03,medium,Merchandising data engineers,"Outputs equal for two weeks"
+NB-06,"Supply chain: stock snapshots, replenishment, warehouse extracts (17 graphs)",refactor,4,NB-03,high,Supply chain data engineers,"Outputs equal for two weeks; source pools agreed with the warehouse team (added in 1.1)"
+NB-07,"Commerce: web shop, loyalty, marketing (18 graphs)",refactor,5,NB-03,medium,Commerce data engineers,"Outputs equal for two weeks"
+NB-08,"Basket-affinity job",refactor,2,NB-03,high,Commerce data engineers,"Finished before 07:00 every night"
+NB-09,"Old shared scheduler",retire,5,NB-04;NB-05;NB-06;NB-07,low,Head of the data platform,"Switched off in month eleven"

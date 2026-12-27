@@ -1,9 +1,13 @@
 # Document types of the architecture pack, diagram types, styles and icon packs these cases do
-# not use yet. `docforge site coverage .` fails when an item is neither covered by a document nor
+# not use. `docforge site coverage .` fails when an item is neither covered by a document nor
 # listed here, and when a covered item stays listed; each entry leaves this list when a case
 # uses it.
 #
-# Items that no case needs stay here: a diagram is drawn because a document needs it.
+# Items that no case needs stay here: a document is written because a case needs it, and a
+# diagram is drawn because a document needs it. The data engineering cases use the documents a
+# data team writes (decision records, migration plans, interface specifications, postmortems,
+# quality scenarios, readiness reviews, data architectures, low-level designs, technology
+# evaluations), plus the exercise plan of the security pack, which this list does not count.
 pending:
   document_types:
     - arch-vision
@@ -16,37 +20,23 @@ pending:
     - app-portfolio
     - reference-arch
     - sad
-    - adr
     - domain-model
-    - quality-scenarios
     - rfc
-    - interface-spec
-    - data-architecture
-    - lld
-    - tech-eval
     - tco
     - business-case
     - risk-register
-    - tech-debt-register
     - bcdr
-    - readiness
     - gap-analysis
-    - migration-plan
     - roadmap
     - arch-review
     - arch-contract
-    - postmortem
   diagram_types:
     - c4-context
     - c4-container
-    - c4-component
     - deployment
-    - sequence
     - capability-map
     - class-diagram
     - context-map
-    - dataflow
-    - er-diagram
     - layered-view
     - mindmap
     - module-dependencies
@@ -55,13 +45,5 @@ pending:
     - units
     - value-stream
     - infra-model
-  styles:
-    - classic
-    - outline
-    - cloud
-  icon_packs:
-    - aws
-    - azure
-    - concepts
-    - gcp
-    - k8s
+  styles: [outline, cloud]
+  icon_packs: [aws, azure, concepts, gcp, k8s]

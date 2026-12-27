@@ -1,0 +1,8 @@
+entity,domain,owner,steward,classification,system_of_record,retention,quality_dimensions
+Sales line (fact),Commerce,Finance controller,Analytics engineering lead,internal,Store sales events and online orders,Seven years plus the current year,"Accuracy; Completeness; Timeliness"
+Date,Platform,Analytics engineering lead,Analytics engineering lead,public,Generated calendar,Ten years,"Consistency"
+Store,Commerce,Head of store operations,Analytics engineering lead,internal,Store master in the ERP,All versions,"Accuracy; Consistency"
+Product,Merchandising,Merchandising planning lead,Analytics engineering lead,internal,Product information management,All versions,"Accuracy; Uniqueness; Consistency"
+Loyalty member,Commerce,Head of loyalty,Analytics engineering lead,confidential,Customer data product,As the customer data product,"Uniqueness; Validity"
+Promotion,Merchandising,Pricing owner,Analytics engineering lead,internal,Promotion system,Seven years,"Uniqueness; Validity"
+Wide store table,Commerce,Head of store operations,Analytics engineering lead,internal,Derived from the star,Rebuilt nightly,"Consistency; Timeliness"

@@ -1,0 +1,34 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: procedures-index
+assumptions:
+  - id: calendar
+    value: "Pipeline built November 2027 to January 2028; design 15 January 2028; pilot 7 February to 30 April 2028; whole library Thursday 1 June 2028 after a first full ingestion on 30 and 31 May; procedure withdrawn 29 June and found in answers Thursday 13 July 2028; design version 1.1 on 1 August 2028; evaluation 4 to 15 June 2029, report 18 June 2029; plan 25 June 2029; build and dual writes from Sunday 8 July, switch Tuesday 10 July 2029, mismatch found Thursday 12 July, old index removed Tuesday 24 July; plan version 1.1 on 30 July 2029"
+    used_in: [case, data-architecture, tech-eval, migration-plan]
+    why: "The handbook gives six weeks after launch, a year after launch, a Tuesday and two weeks, and no dates. The pilot and the library opening agree with the governance and architecture case sites of the library."
+    status: proposed
+  - id: later-dates
+    value: "Documents dated 2028 and 2029 use the standards and products known in December 2026"
+    used_in: [case, data-architecture, tech-eval, migration-plan]
+    why: "The story of the handbook lasts longer than the calendar of its first edition."
+    status: proposed
+  - id: targets
+    value: "At least 95% of content changes and 99% of permission changes within 15 minutes; recall at 10 of at least 0.80"
+    used_in: [case, data-architecture, tech-eval]
+    why: "The handbook gives the results (97% and 99%; 0.84, 0.78, 0.86) and not the targets."
+    status: proposed
+  - id: index-details
+    value: "Field names of the passage record, passage size of about 300 to 500 tokens, the six-year lineage retention, the validity field and the owner report each month"
+    used_in: [data-architecture]
+    why: "The handbook describes structure chunks with headers, permission fields, cached versioned embeddings, upserts, deletes, weekly reconciliation, lineage events and the scope rules added after the archive case."
+    status: proposed
+  - id: evaluation-scores
+    value: "The scores of the three candidates other than the chosen one's recall; the weights; the cost and latency scores; the names Candidate A, B and C"
+    used_in: [tech-eval]
+    why: "The handbook gives three candidates, the chosen one's recall (0.86 overall, 0.83 in the weakest language against 0.64), the retirement in eight months and the cost of re-embedding."
+    status: proposed
+  - id: switch-details
+    value: "The four query service instances by name, the two-day evaluation on 8 and 9 July, the similarity alert threshold, the incident times on 12 July"
+    used_in: [migration-plan]
+    why: "The handbook gives about 5 hours of re-embedding, dual writes during build and two days of evaluation, a Tuesday switch, two weeks of the old index, 8% of requests on one of four instances."
+    status: proposed

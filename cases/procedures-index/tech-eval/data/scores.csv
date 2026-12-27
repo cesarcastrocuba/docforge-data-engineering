@@ -1,0 +1,7 @@
+criterion,group,weight,Current model,Candidate A,Candidate B,Candidate C
+Recall at 10 on 300 questions (all languages),Functional suitability,30,3,5,4,3
+Recall at 10 in the weakest language,Functional suitability,25,1,4,1,1
+Provider support horizon,Maintainability,15,1,4,4,3
+Query embedding latency,Performance efficiency,10,4,3,4,2
+Re-embedding and running cost,Cost,10,5,3,4,2
+Vector dimension and index size,Performance efficiency,10,3,3,3,4

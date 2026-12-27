@@ -1,0 +1,126 @@
+- id: TD-01
+  name: Warehouse ETL tool still running 1,150 jobs
+  type: architectural
+  quadrant: prudent-deliberate
+  description: The warehouse was switched off on 31 October 2028, but its ETL tool still feeds finance closings, partner exports, some lakehouse tables and a few reports. Two specialists know it; one plans to retire within two years.
+  consequences: About 380,000 euros a year in license plus servers; business rules locked in graphical mappings that only two people can read; a second scheduler beside the orchestrator.
+  remediation: Inventory from the metadata export joined with lineage and access logs; retire jobs without read outputs after notice; freeze new jobs; translate the rest into transformation models, with agents for drafts and engineers for review; rebuild finance closings by hand; parallel runs with signed equivalence.
+  reporter: Head of the data platform
+  assignee: ETL retirement team
+  principal: 1300
+  interest: 45
+  status: in-progress
+  found: 2028-11-01
+  target: 2030-05-31
+- id: TD-02
+  name: Settings that live in configuration but belong in code
+  type: code
+  quadrant: reckless-inadvertent
+  description: The basket job read its salt count from configuration and used a default of one when the value was missing. Twenty-three other Spark jobs read tuning values that change their results or their runtime the same way.
+  consequences: A configuration change outside the job's repository can silently remove a fix; in June 2028 the basket job ran seven hours for four nights.
+  remediation: Move every value that a job's correctness or skew handling depends on into code with a test; keep only environment values in configuration.
+  reporter: Commerce data engineers
+  assignee: Domain data engineers
+  principal: 18
+  interest: 2
+  status: in-progress
+  found: 2028-06-23
+  target: 2029-03-31
+- id: TD-03
+  name: Jobs that only finish late have no alert
+  type: infrastructure
+  quadrant: prudent-inadvertent
+  description: Of about 900 scheduled pipelines, about 110 feed a consumer with a deadline; 31 have an alert on runtime or on the age of their output.
+  consequences: A job that slows down without failing leaves consumers on old data with no signal; the app showed yesterday's recommendations for four days in June.
+  remediation: Runtime alert at twice the median for every pipeline with a deadline, and a freshness signal shown to the consumer, as the app now shows the age of its recommendations.
+  reporter: Orchestration product lead
+  assignee: Orchestration product team
+  principal: 25
+  interest: 4
+  status: in-progress
+  found: 2028-06-23
+  target: 2029-02-28
+- id: TD-04
+  name: Retries restart tasks that a person stopped
+  type: design
+  quadrant: prudent-inadvertent
+  description: The retry policy treats a killed session like a transient failure. On 18 April 2028 it restarted 14 backfill intervals that the warehouse team had just stopped.
+  consequences: An operator of another system cannot stop our load with one action; incidents last longer.
+  remediation: Classify a session killed by the source as permanent; add a stop switch per source pool that source owners can use.
+  reporter: Warehouse operations manager
+  assignee: Orchestration product team
+  principal: 6
+  interest: 1
+  status: open
+  found: 2028-04-20
+  target: 2029-01-31
+- id: TD-05
+  name: Shared service account names on operational sources
+  type: infrastructure
+  quadrant: reckless-inadvertent
+  description: Graphs that read operational databases share a few generically named service accounts.
+  consequences: Source owners cannot tell which graph is loading their system; on 18 April the trace stopped at a generic account.
+  remediation: One service account per graph and source, named after the graph.
+  reporter: Orchestration product lead
+  assignee: Orchestration product team
+  principal: 8
+  interest: 1
+  status: in-progress
+  found: 2028-04-20
+  target: 2029-01-31
+- id: TD-06
+  name: Settings copied into the 51 Spark jobs rewritten from Hadoop
+  type: code
+  quadrant: prudent-deliberate
+  description: To meet the Hadoop switch-off on 30 September 2028, the 51 jobs rewritten for Spark kept memory and partition settings copied from their Hadoop versions. The head of the data platform accepted this on 4 September 2028, to keep the switch-off date, on condition that the settings are removed by June 2029.
+  consequences: Adaptive execution is often overridden by fixed partition counts; runtimes and costs are higher than needed; the basket job improved by 20 minutes when its copied settings were removed.
+  remediation: Remove copied settings job by job, with a runtime and cost comparison in the pull request.
+  reporter: Supply chain data engineers
+  assignee: Domain data engineers
+  principal: 20
+  interest: 3
+  status: open
+  found: 2028-10-02
+  target: 2029-06-30
+- id: TD-07
+  name: Template upgrades replaced job settings
+  type: build
+  quadrant: prudent-inadvertent
+  description: Upgrading the shared job template replaced each job's custom configuration file with the template's default.
+  consequences: The basket job lost its salt count in June 2028.
+  remediation: Template upgrades merge settings instead of replacing them, and every change of defaults is announced.
+  reporter: Commerce data engineers
+  assignee: Platform team
+  principal: 5
+  interest: 0
+  status: repaid
+  found: 2028-06-23
+  target: 2028-07-14
+- id: TD-08
+  name: Shared date and currency library without an owner
+  type: code
+  quadrant: prudent-inadvertent
+  description: A library written by a platform engineer in the first month as a convenience was used by every domain and owned by nobody.
+  consequences: A change shifted the exchange-rate date by one day; Swiss margin figures were wrong in four weekly reports, and finding who could approve a ten-minute fix took two days.
+  remediation: The library became a fifth platform product with an owner, tests and a changelog; any code imported by more than one domain is a platform product or copied.
+  reporter: Finance controller
+  assignee: Platform team
+  principal: 10
+  interest: 0
+  status: repaid
+  found: 2028-05-08
+  target: 2028-05-31
+- id: TD-09
+  name: Jobs on old versions of the shared crypto library
+  type: versioning
+  quadrant: prudent-inadvertent
+  description: Twelve jobs ran library versions from before the library stopped keeping wrapped keys in checkpoints; one of them stopped on 29 October 2028 when old key versions were disabled.
+  consequences: A key rotation can stop a job that still holds an old key.
+  remediation: The deployment pipeline rejects library versions below a minimum; the rotation runbook lists running jobs and their versions first.
+  reporter: Storage product lead
+  assignee: Platform team
+  principal: 4
+  interest: 0
+  status: repaid
+  found: 2028-10-29
+  target: 2028-11-17

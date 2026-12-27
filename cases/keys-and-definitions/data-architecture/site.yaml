@@ -1,0 +1,6 @@
+summary: "One sales star at sales-line grain with five conformed dimensions, and the version written after a rebuild gave 70% of product keys to other products in a planning tool outside the platform."
+section: "4.1, 4.2, 4.6"
+shows:
+  - "Grain, dimensions and history chosen against the questions of finance, merchandising and stores"
+  - "Keys that a rebuild reproduces exactly"
+  - "A boundary rule: surrogate keys stay inside, natural keys go out"

@@ -1,0 +1,6 @@
+summary: "The first restore drill that put the order database and five critical lake tables back to the same moment, twelve days earlier, and what the two tables that could not come back changed."
+section: "18.2, 18.4, 18.6"
+shows:
+  - "A drill planned from a scenario, objectives from the governance register and success criteria written in advance"
+  - "Verification that tells a restore that ran from a restore that worked"
+  - "A nightly check that ties retention settings to recovery promises"

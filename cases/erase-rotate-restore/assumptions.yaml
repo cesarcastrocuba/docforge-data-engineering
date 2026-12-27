@@ -1,0 +1,34 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: erase-rotate-restore
+assumptions:
+  - id: calendar
+    value: "Orchestrator design 10 January 2028, built January to April, live Tuesday 2 May 2028; drill plan 25 May 2028, drill Thursday 15 June 2028 restoring to Saturday 3 June 2028 at 10:41; nightly backup-promise check from July 2028; drill plan version 1.1 on 7 August 2028; rotation plan 2 October 2028, re-wrap Tuesday 17 October 2028, old versions disabled Sunday 29 October 2028, plan version 1.1 on 13 November 2028; service database restore Tuesday 23 January 2029 from a backup of 11 January; design version 1.1 on 12 February 2029"
+    used_in: [case, lld, exercise-plan, migration-plan]
+    why: "The handbook gives durations (four months, three weeks, twelve days), the ninth month and the second year, and no dates. The dates agree with the governance and architecture case sites of the library: recovery tiers approved 28 April 2028, lakehouse live 17 January 2028."
+    status: proposed
+  - id: later-dates
+    value: "Documents dated 2028 and 2029 use the standards and products known in December 2026"
+    used_in: [case, lld, exercise-plan, migration-plan]
+    why: "The story of the handbook lasts longer than the calendar of its first edition."
+    status: proposed
+  - id: targets
+    value: "Erasure completed in under 7 days on average"
+    used_in: [case, lld]
+    why: "The handbook gives the result after a year (4 days) and not the target."
+    status: proposed
+  - id: orchestrator-details
+    value: "Module names, the request states, the daily batch at 02:00, the retry limits, the identity of the legacy system with a manual ticket, the evidence retention of six years, the 21-day deadline alert, the keyed hash and how replay matches it"
+    used_in: [lld]
+    why: "The handbook describes the orchestrator's parts (request intake, identity resolution, lineage and classification index, hooks, deletion log, evidence) and not its internals."
+    status: proposed
+  - id: drill-details
+    value: "Names of the five lake tables and of the two that failed; the injects and their times; the restore point 3 June 2028 at 10:41; the evaluators"
+    used_in: [exercise-plan]
+    why: "The handbook gives the scope (order database and five critical tables, twelve days back), the results and the cost; the plan around them is illustrative."
+    status: proposed
+  - id: rotation-details
+    value: "The number of key-encryption keys (36, per domain and data class), the escrow date 16 October 2028, the restore test from the vault on 27 October, the job's batch size, the minimum library version"
+    used_in: [migration-plan]
+    why: "The handbook gives 2,400 tables, 0 bytes rewritten, about 3 hours, about 19,000 calls, 12 days to retire, one failed job, 11 more on old library versions."
+    status: proposed
