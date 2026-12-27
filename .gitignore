@@ -18,3 +18,4 @@ cases/**/.build.json
 
 /.quarto/
 **/*.quarto_ipynb
+_lastmod.json
