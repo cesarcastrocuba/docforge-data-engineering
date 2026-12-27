@@ -1,0 +1,10 @@
+{
+  "name": "docforge-data-engineering-examples",
+  "title": "DocForge data engineering examples",
+  "family": "architecture",
+  "summary": "Worked data engineering cases from the Data Engineering Handbook, with the documents a data team writes for each, built with DocForge.",
+  "site_url": "https://cesarcastrocuba.github.io/docforge-data-engineering/",
+  "licence": "CC-BY-SA-4.0",
+  "docforge": "0.15.0",
+  "cases": []
+}
