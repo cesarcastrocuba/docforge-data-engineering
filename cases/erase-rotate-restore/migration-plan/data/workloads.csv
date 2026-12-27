@@ -1,0 +1,8 @@
+id,name,strategy,wave,depends_on,complexity,owner,target
+KR-01,"New versions of the 36 key-encryption keys, per domain and data class",refactor,1,,low,Security team,"New versions active; new data keys wrapped with them"
+KR-02,"Escrow of the new versions in the recovery vault",refactor,1,KR-01,low,Security team,"Copies in the vault before any re-wrap"
+KR-03,"Inventory of table keys from the catalog (about 2,400 tables)",refactor,1,,medium,Data platform engineers,"Every table with its wrapped data keys and key version"
+KR-04,"Re-wrap job: unwrap with the old version, wrap with the new, table name as context",refactor,2,KR-02;KR-03,medium,Data platform engineers,"Inventory shows 0 table keys on old versions; 0 bytes rewritten"
+KR-05,"Restore test of a table backup with keys from the vault",retain,3,KR-04,low,Data platform engineers,"Restored table readable with escrowed versions"
+KR-06,"Running jobs listed with their crypto library version (added in 1.1)",refactor,3,KR-04,medium,Data platform engineers,"No running job below the minimum library version"
+KR-07,"Disable old versions of the key-encryption keys",retire,4,KR-05;KR-06,medium,Security team,"Within 30 days of the re-wrap; no job fails"

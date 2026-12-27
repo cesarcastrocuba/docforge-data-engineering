@@ -1,0 +1,14 @@
+time,event,source
+2028-03-21T16:30:00+01:00,"In one country, promotions of a supplier who replaced another are entered again under the new supplier; the old rows are not ended",Promotion system audit log
+2028-03-22T09:10:00+01:00,"The 09:10 run joins base prices with promotions; two promotion rows per affected product double the rows, and the aggregation sums them; all nine checks pass",Run history
+2028-03-22T09:12:00+01:00,"The web shop shows double prices for about 11,800 sellable variants in that country",Web shop logs
+2028-03-22T09:25:00+01:00,"The first order at a doubled price is placed; ten more runs publish the same prices by 11:40",Order records
+2028-03-22T11:05:00+01:00,"A customer calls customer service about a price twice the one in the printed leaflet",Contact center
+2028-03-22T11:35:00+01:00,"The third complaint of the morning; the agent writes to the pricing owner",Contact center
+2028-03-22T11:40:00+01:00,The pricing owner confirms doubled prices and calls the data team,Pricing channel
+2028-03-22T11:50:00+01:00,"The data team republishes the prices of 08:55 and stops the pipeline; the web shop shows correct prices",Run history
+2028-03-22T13:30:00+01:00,"The cause is found: two promotion rows per product after the supplier change; the old rows are ended in the promotion system",Investigation note
+2028-03-22T14:15:00+01:00,The pipeline runs again with a uniqueness check added by hand to this run,Run history
+2028-03-23T12:00:00+01:00,"All 214 orders are identified; the head of e-commerce decides: each customer keeps the order at the correct price with a refund and a voucher, or cancels with a larger voucher",Minutes
+2028-03-27T17:00:00+02:00,"151 orders kept at the correct price, 63 cancelled with a voucher; about 31,000 euros in all",Customer service report
+2028-03-29T10:00:00+02:00,"Review with pricing, customer service and the data team",Minutes

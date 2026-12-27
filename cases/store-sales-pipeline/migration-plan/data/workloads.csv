@@ -1,0 +1,11 @@
+id,name,strategy,wave,depends_on,complexity,owner,target
+IN-01,"Pilot: 12 sources of all four kinds (4 databases, 4 file feeds, 3 interfaces, 1 stream)",replatform,1,,medium,Ingestion product lead,"Same structure, metadata and monitors in the landing zone; freshness equal or better"
+IN-02,"Order, stock and customer databases by log-based capture (14)",replatform,2,IN-01,high,Ingestion product lead,"Capture into streams; alerts on reader delay and retained log size"
+IN-03,"Other operational databases by log-based capture (46)",replatform,2,IN-02,medium,Domain data engineers,"Median freshness 2 minutes"
+IN-04,"Till files of about 220 stores",replatform,3,IN-01,medium,Data engineer for sales,"Manifests and completeness markers; sums per store and day reconciled"
+IN-05,"Supplier, bank and partner file feeds (66)",replatform,3,IN-01,medium,Domain data engineers,"Immutable names, manifests; landing as delivered"
+IN-06,"Software services with managed connectors: marketing, HR, finance (31)",repurchase,4,IN-01,medium,Ingestion product lead,"Overlap window and deduplication by key and version"
+IN-07,"Own and partner interfaces (14)",replatform,4,IN-01,medium,Domain data engineers,"Overlap window and deduplication by key and version"
+IN-08,"Event streams of web shop, app and stores (16)",replatform,5,IN-02,medium,Ingestion product lead,"Stream sinks with deduplication; median freshness 5 minutes"
+IN-09,"Four old ingestion frameworks and their servers",retire,5,IN-02;IN-03;IN-04;IN-05;IN-06;IN-07;IN-08,low,Head of the data platform,"Switched off after their last source moved; about 160,000 EUR a year saved"
+IN-10,"About 140 scripts without framework",retire,5,IN-09,low,Head of the data platform,"Each replaced by a connector or retired with its owner's agreement"

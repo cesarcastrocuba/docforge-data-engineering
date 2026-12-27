@@ -1,0 +1,8 @@
+id,action,type,priority,owner,due,status,ticket
+PR-01,"Check uniqueness of product and country after every join in the price pipeline; verified by a test with a duplicated promotion row that stops the run",prevent,p0,Commercial data engineer,2028-04-07,done,COM-301
+PR-02,"Compare each new price with the last published one; if more than 2% of prices move by more than 30% in one run, keep the last good prices in the web shop and page the pricing owner; verified by a replay of the 09:10 run of 22 March",prevent,p0,Commercial data engineer,2028-05-08,done,COM-302
+PR-03,"Let planned price campaigns announce themselves in the shared calendar, raising the limit for their run only; verified with the spring campaign",process,p0,Pricing owner,2028-05-08,done,COM-303
+PR-04,"Alert the pricing owner when price volume or the share of changed prices leaves its normal band, also below the breaker; verified by planted runs",detect,p1,Commercial data engineer,2028-05-31,open,COM-304
+PR-05,"End old promotion rows automatically when a supplier is replaced, in the promotion system; verified by a supplier change in test",prevent,p1,Merchandising systems team,2028-06-30,open,MER-118
+PR-06,"Give customer service a direct line to the pricing owner for suspected price faults, with a threshold of two similar calls; verified in a drill",detect,p1,Customer service lead,2028-04-28,done,CS-77
+PR-07,"Give every check on the price pipeline an owner, a severity and the requirement it protects; delete checks without one",process,p2,Commercial data engineer,2028-06-30,open,COM-305

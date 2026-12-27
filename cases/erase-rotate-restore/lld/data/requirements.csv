@@ -1,0 +1,8 @@
+id,requirement,design_element,test
+R-01,"Complete each verified request in every system and data set that holds the person, within one month",Planner; Hook dispatcher,"Audit sample of 20 erased customers each quarter: 0 present"
+R-02,"Find data sets from the identifier index and lineage, not from a fixed list",Planner,"New data product without a hook fails its template check"
+R-03,"Delete in open tables so that rows are physically gone within the legal deadline",Hook dispatcher; Table maintenance,"Row absent from current version and from time travel after 7 days"
+R-04,"Record evidence per request without keeping the person's identifiers in clear",Evidence store,"Evidence holds a keyed hash only; contract test on the record"
+R-05,"Keep a deletion log for every system with a hook, outside those systems (added in 1.1)",Deletion log,"Log entry exists for each hook call, sources included"
+R-06,"Re-apply deletions to a restored system before it reconnects to pipelines (added in 1.1)",Replay service,"Restore runbook test: restored copy holds no logged identifier before reconnection"
+R-07,"Alert when an erased identifier appears in any new ingestion (added in 1.1)",Reappearance check,"Planted test identifier in a staging feed raises an alert within one run"

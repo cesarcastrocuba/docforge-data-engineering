@@ -1,0 +1,6 @@
+summary: "Double prices on 11,800 products for 2 hours 40 minutes while every check on every price passed, and the checks that now look at a whole run before it is published."
+section: "11.2, 11.4, 11.6"
+shows:
+  - "Checks on single values that cannot see a fault in the whole"
+  - "A response chosen for faults nobody can list in advance"
+  - "Customers told what they were promised, not what the price should have been"

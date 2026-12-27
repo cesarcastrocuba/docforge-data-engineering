@@ -1,0 +1,6 @@
+summary: "A free-text address column in a 2.3-terabyte order database split into structured fields in five reversible releases, and the version written after a reader nobody had listed lost its fraud signal for a night."
+section: "3.1, 3.4, 3.6"
+shows:
+  - "Expand and contract, with each step reversible"
+  - "A backfill that pauses when replication lag grows"
+  - "Readers found from the database's own statistics, not only from lists"

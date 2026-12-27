@@ -1,0 +1,6 @@
+summary: "The blue-green change of embedding model under a live assistant: a second index built in five hours with dual writes, an alias switch on a Tuesday, and the query instance that kept the old model."
+section: "22.3, 22.6"
+shows:
+  - "Dual writes from a recorded start marker, so the new index is current at switch time"
+  - "Role tests on the new index before any user reaches it"
+  - "A model change that touches two sides: the index and the queries"

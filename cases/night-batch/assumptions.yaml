@@ -1,0 +1,34 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: night-batch
+assumptions:
+  - id: calendar
+    value: "Plan 4 October 2027; owner notice for 96 jobs from 4 October, switch-off of 55 on 6 December 2027; waves by domain from October 2027 to July 2028; basket job repaired in January 2028; margin backfill on three weekends in March 2028; backfill incident Tuesday 18 April 2028; postmortem 2 May; plan version 1.1 on 8 May 2028; template upgrade 19 June 2028; old scheduler off 21 August 2028; register 11 December 2028; ETL retirement from 4 December 2028, tool off Sunday 24 March 2030; annual rebate job (run at the end of May, file collected by the partner the following May) retired at its wave's usage check in mid-May 2029, missing file reported in May 2030"
+    used_in: [case, migration-plan, postmortem, tech-debt-register]
+    why: "The handbook gives months counted from the start (month seven, month eleven, five months later, the sixteenth month, two months after) and no dates. The Hadoop switch-off on 30 September 2028 and the warehouse switched off on 31 October 2028 come from the data architecture examples."
+    status: proposed
+  - id: later-dates
+    value: "Documents dated 2028 use the standards and products known in December 2026"
+    used_in: [case, migration-plan, postmortem, tech-debt-register]
+    why: "The story of the handbook lasts longer than the calendar of its first edition."
+    status: proposed
+  - id: targets
+    value: "Reports by 06:00 on 98% of days; at most one night a quarter on incomplete data; at most five manual reruns a month"
+    used_in: [case, migration-plan]
+    why: "The handbook gives these values as results, not as targets set in advance."
+    status: proposed
+  - id: waves
+    value: "Five waves: platform and reference data, finance, merchandising, supply chain, commerce; graphs, tasks and engineer-days per wave; two weeks of parallel run per domain"
+    used_in: [migration-plan]
+    why: "The handbook gives 64 graphs, about 300 tasks, about 300 engineer-days over ten months, domain-by-domain moves with two weeks of parallel running, and the switch-off in month eleven. The split is ours."
+    status: proposed
+  - id: backfill-timeline
+    value: "Times of the night of 18 April 2028 except 05:30; the replica lag and write latency values; the name of the pool; two slots for the warehouse replica; the window 22:00 to 04:00; the 280 snapshots per interval"
+    used_in: [postmortem, migration-plan]
+    why: "The handbook gives the Tuesday, 05:30, 90 intervals at once, the replica that held the primary back, 20 minutes to trace, 40 minutes late, about 300 late deliveries, the three changes and the runbook. The minute-by-minute times are ours."
+    status: proposed
+  - id: debt-estimates
+    value: "Principal and interest of every debt item in engineer-days; the dates found and targets; the shared date library's owner; 11 old library versions taken from the encryption examples of this site"
+    used_in: [tech-debt-register]
+    why: "The handbook describes each item and its consequences; the estimates in engineer-days are ours."
+    status: proposed

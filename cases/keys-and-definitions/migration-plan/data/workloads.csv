@@ -1,0 +1,8 @@
+id,name,strategy,wave,depends_on,complexity,owner,target
+AD-01,"Expand: structured columns street, postal code, city, country (nullable)",refactor,1,,low,Order services team,"Columns added without locking; no reader affected"
+AD-02,"Dual write from the order service",refactor,2,AD-01,medium,Order services team,"Every new or changed order writes both forms for a week in production"
+AD-03,"Backfill of about 61 million addresses in batches of 5,000",refactor,3,AD-02,high,Order services team,"Batches pause above 2 seconds of replication lag; unparsed addresses to a review table"
+AD-04,"Warehouse integration reads the new columns",refactor,4,AD-03,medium,Warehouse integration team,"Labels printed from structured fields for a week without error"
+AD-05,"Customer service tool reads the new columns",refactor,4,AD-03,low,Customer service systems,"Agents see structured addresses"
+AD-06,"Lakehouse pipeline reads the new columns",refactor,4,AD-03,medium,Commerce data engineers,"Capture stream carries new fields; old field kept until the drop"
+AD-07,"Contract: stop writing and drop the free-text column in one release",retire,5,AD-04;AD-05;AD-06,medium,Order services team,"All four listed readers confirmed; (added in 1.1) no query on the column in the database statement statistics for 30 days"

@@ -1,0 +1,6 @@
+summary: "The deletion orchestrator that carries one erasure request to every copy of a customer, and the version written after a twelve-day-old restore brought 43 erased customers back."
+section: "16.4, 16.6, 18.5"
+shows:
+  - "Finding every copy from an index of identifiers and from lineage"
+  - "Deletion in open tables that is complete only after snapshot expiry"
+  - "A deletion log kept outside the systems it covers, replayed before a restored system reconnects"

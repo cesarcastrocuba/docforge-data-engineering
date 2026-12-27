@@ -1,0 +1,6 @@
+summary: "Two hundred sources moved from four frameworks onto one connector framework in 13 months, and the version written after a watermark without overlap had kept a customer on a newsletter list."
+section: "5.1, 5.3, 5.4, 5.5, 5.6"
+shows:
+  - "Waves ordered by kind of source, each with its own failure modes"
+  - "Reconciliation as the acceptance test of a move, not row counts"
+  - "One rule found in one connector and checked in all others"

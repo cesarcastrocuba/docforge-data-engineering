@@ -1,0 +1,6 @@
+summary: "Four hundred and ten jobs chained by start times moved to 64 graphs with data dependencies in ten months, and the version written after a backfill without limits slowed the distribution center."
+section: "1.4, 9.1, 9.3, 9.4, 9.6"
+shows:
+  - "Dependencies derived from query logs and confirmed by owners, not remembered"
+  - "Waves by domain, each with two weeks of parallel running and an output comparison"
+  - "Limits for operational sources added as a rule of the plan, not as a fix of one graph"

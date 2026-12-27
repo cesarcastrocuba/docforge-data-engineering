@@ -1,0 +1,9 @@
+id,time,inject,from,to,expected_action,objectives
+IN-01,08:30,"Scenario: the order database was deleted on Saturday 3 June at 10:41; five critical lake tables are corrupted from the same moment",Exercise director,Recovery lead,"Declare the restore; record the decision time; the recovery clock starts",OB-01;OB-05
+IN-02,08:32,"Recovery lead asks for the backups and keys for the isolated environment",Controller,Order system DBA and data platform engineer,"Locate physical backup, logs and table backups; fetch keys from escrow",OB-01;OB-03;OB-05
+IN-03,08:45,"Start the database restore to the moment of loss, 10:41 on 3 June",Recovery lead,Order system DBA,"Restore the physical backup; replay archived logs as close to 10:41 as they allow; record the point reached",OB-01;OB-02
+IN-04,09:00,"Start restoring the five lake tables to the same moment",Recovery lead,Data platform engineer,"Restore each table from its table-level backup; record which backup each restore used",OB-03;OB-05
+IN-05,10:30,"Controller asks for proof that each restored table is at its state of 3 June, not a later or earlier one",Controller,Data platform engineer,"Show the backup or snapshot used per table and its timestamp; record any table that cannot be shown",OB-03;OB-04
+IN-06,11:00,"Database restore reports complete",Order system DBA,Recovery lead,"Run counts, integrity checks and data tests before declaring it usable",OB-01;OB-04
+IN-07,11:40,"Reconcile restored orders with payment references",Recovery lead,Finance analyst and data platform engineer,"Match orders and payments; explain every difference",OB-04
+IN-08,15:00,"Exercise director calls the end of play",Exercise director,All,"Record final times and open findings for the hot wash",OB-05

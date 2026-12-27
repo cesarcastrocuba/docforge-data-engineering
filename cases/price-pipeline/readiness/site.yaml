@@ -1,0 +1,6 @@
+summary: "Whether pipeline changes may deploy automatically one by one: a go with four conditions, a branch of production for every pull request, and an open item on shared code that was given a date instead of a block."
+section: "19.1, 19.2, 19.3, 19.4, 19.5, 19.6"
+shows:
+  - "Small, reversible changes argued from the failure rate of large batches"
+  - "Owner approval kept where automatic checks cannot judge"
+  - "An accepted open item with an owner, a date and the risk written next to it"

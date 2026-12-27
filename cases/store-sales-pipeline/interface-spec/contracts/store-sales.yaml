@@ -1,0 +1,112 @@
+asyncapi: 3.0.0
+info:
+  title: STORE-SALES
+  version: 4.0.0
+  description: |
+    Sales and returns completed at the tills of about 220 stores. Schemas are Avro,
+    registered per topic with full compatibility (backward and forward) checked in the
+    producer's build, because consumers upgrade later than the producer.
+    Decimal amounts are Avro decimal logical types; this file shows them as strings
+    with their precision and scale, as the JSON form of the schema carries them.
+    Delivery is at least once: every consumer de-duplicates by eventId. The semantics
+    of every amount are in the interface specification, which decides where this file
+    and the text differ.
+defaultContentType: application/vnd.apache.avro+binary
+servers:
+  eventLog:
+    host: events.quillmere.example
+    protocol: kafka
+    description: Partitioned event log of the platform (illustrative)
+channels:
+  storeSalesV3:
+    address: store-sales.v3
+    servers: [{$ref: "#/servers/eventLog"}]
+    description: Version 3, discounts rounded per line; read until 1 July 2029, then removed
+    messages:
+      SaleCompletedV3: {$ref: "#/components/messages/SaleCompletedV3"}
+      ReturnCompletedV3: {$ref: "#/components/messages/ReturnCompletedV3"}
+  storeSalesV4:
+    address: store-sales.v4
+    servers: [{$ref: "#/servers/eventLog"}]
+    description: Version 4, rounding stated per receipt; keyed by storeId, 24 partitions, 7-day retention
+    messages:
+      SaleCompleted: {$ref: "#/components/messages/SaleCompleted"}
+      ReturnCompleted: {$ref: "#/components/messages/ReturnCompleted"}
+operations:
+  publishStoreSales:
+    action: send
+    channel: {$ref: "#/channels/storeSalesV4"}
+    summary: The point-of-sale gateway publishes every completed sale and return
+    messages:
+      - $ref: "#/channels/storeSalesV4/messages/SaleCompleted"
+      - $ref: "#/channels/storeSalesV4/messages/ReturnCompleted"
+  publishStoreSalesV3:
+    action: send
+    channel: {$ref: "#/channels/storeSalesV3"}
+    summary: The same events in version 3, rounded per line, during the overlap only
+    messages:
+      - $ref: "#/channels/storeSalesV3/messages/SaleCompletedV3"
+      - $ref: "#/channels/storeSalesV3/messages/ReturnCompletedV3"
+  consumeStoreSales:
+    action: receive
+    channel: {$ref: "#/channels/storeSalesV4"}
+    summary: Fourteen declared consumers move to version 4 by 1 July 2029
+    messages:
+      - $ref: "#/channels/storeSalesV4/messages/SaleCompleted"
+      - $ref: "#/channels/storeSalesV4/messages/ReturnCompleted"
+components:
+  messages:
+    SaleCompleted:
+      name: SaleCompleted
+      payload: {$ref: "#/components/schemas/Receipt"}
+    ReturnCompleted:
+      name: ReturnCompleted
+      payload: {$ref: "#/components/schemas/Receipt"}
+    SaleCompletedV3:
+      name: SaleCompletedV3
+      payload: {$ref: "#/components/schemas/ReceiptV3"}
+    ReturnCompletedV3:
+      name: ReturnCompletedV3
+      payload: {$ref: "#/components/schemas/ReceiptV3"}
+  schemas:
+    Receipt:
+      type: object
+      required: [eventId, storeId, tillId, laneType, receiptId, businessDate, eventTime, currency, discountRounding, lines]
+      properties:
+        eventId: {type: string, format: uuid}
+        storeId: {type: string, description: "Four-character store code"}
+        tillId: {type: string}
+        laneType: {type: string, enum: [staffed, self-checkout]}
+        cashierId: {type: string, description: "Absent on self-checkout lanes (since version 2)"}
+        receiptId: {type: string}
+        businessDate: {type: string, format: date, description: "Store's trading day in local time"}
+        eventTime: {type: string, format: date-time, description: "UTC with offset"}
+        currency: {type: string, enum: [EUR, CHF]}
+        discountRounding: {type: string, enum: [line, basket], description: "Added in version 4"}
+        paymentToken: {type: string, description: "Token of the payment provider; never a card number"}
+        lines:
+          type: array
+          items: {$ref: "#/components/schemas/Line"}
+    Line:
+      type: object
+      required: [lineNo, sku, quantity, unitPrice, discountAmount, lineAmount, taxes]
+      properties:
+        lineNo: {type: integer}
+        sku: {type: string}
+        quantity: {type: string, description: "Decimal(9,3); negative on returns"}
+        unitPrice: {type: string, description: "Decimal(12,2), gross, before discount"}
+        discountAmount: {type: string, description: "Decimal(12,2), positive"}
+        lineAmount: {type: string, description: "Decimal(12,2) = quantity x unitPrice - discountAmount"}
+        taxes:
+          type: array
+          description: "Tax components of the line (version 3); one entry in most countries"
+          items:
+            type: object
+            required: [code, rate, amount]
+            properties:
+              code: {type: string}
+              rate: {type: string}
+              amount: {type: string, description: "Decimal(12,2)"}
+    ReceiptV3:
+      type: object
+      description: "As Receipt, without discountRounding; every discount rounded per line"

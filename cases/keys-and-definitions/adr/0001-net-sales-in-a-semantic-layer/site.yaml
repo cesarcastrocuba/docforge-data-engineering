@@ -1,0 +1,6 @@
+summary: "Net sales defined once, owned by finance and served to every report from a semantic layer, and the amendment written after a dashboard built its own formula because adding a dimension took too long."
+section: "15.4, 15.6"
+shows:
+  - "A decision that is mostly about agreement, with code as the smaller part"
+  - "Related metrics named apart instead of one metric with options"
+  - "A workaround read as a signal about the speed of the official path"

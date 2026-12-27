@@ -1,0 +1,6 @@
+summary: "The first yearly rotation of the lakehouse's key-encryption keys: 2,400 table keys re-wrapped in three hours with no data rewritten, and the streaming job that kept an old wrapped key in its checkpoint."
+section: "17.2, 17.5, 17.6"
+shows:
+  - "Rotation by re-wrapping data keys instead of re-encrypting data"
+  - "Escrow and a restore test from the vault before anything is disabled"
+  - "An inventory of keys that missed the keys held by running jobs"

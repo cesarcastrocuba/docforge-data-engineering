@@ -1,0 +1,6 @@
+id,objective,capability,criteria
+OB-01,"Restore the order database to the chosen moment within its recovery time",Database recovery,"Verified and usable within 4 hours of the decision to restore"
+OB-02,"Lose no more data than the recovery point allows",Database recovery,"Gap between restore point and moment of loss at most 15 minutes"
+OB-03,"Restore five critical lake tables to the same moment from backups",Lake recovery,"5 of 5 tables at the state of day minus 12, from backups, not from time travel"
+OB-04,"Show that restored data is complete and consistent",Verification,"Counts and totals match; orders reconcile exactly with payment references"
+OB-05,"Measure each step against the objectives",Measurement,"Times recorded for finding backups, keys, restoring, verifying and reconnecting"
