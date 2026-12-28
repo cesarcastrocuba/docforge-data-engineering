@@ -140,3 +140,4 @@ on 31 October 2028 follow the data architecture examples.
 These cases of other handbooks take up a related subject.
 
 - *Enterprise architecture cases*: [Retiring the ERP and leaving the data center](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/erp-datacentre-exit/index.html)
+- *Data architecture cases*: [One lakehouse instead of three platforms](https://cesarcastrocuba.github.io/docforge-data-architecture/site/one-lakehouse/index.html)

@@ -149,3 +149,5 @@ These cases of other handbooks take up a related subject.
 
 - *Software architecture cases*: [The Order API and its events](https://cesarcastrocuba.github.io/docforge-software-architecture/site/order-api/index.html)
 - *Solutions architecture cases*: [Streaming telemetry platform](https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/telemetry/index.html)
+- *Data architecture cases*: [Twelve data products and a feed that went quiet](https://cesarcastrocuba.github.io/docforge-data-architecture/site/data-products/index.html)
+- *Data architecture cases*: [Four stores and two regions for the order platform](https://cesarcastrocuba.github.io/docforge-data-architecture/site/order-platform-stores/index.html)
