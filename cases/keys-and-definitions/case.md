@@ -127,3 +127,4 @@ Handbook*. The lakehouse go-live on 17 January 2028 follows the data architectur
 These cases of other handbooks take up a related subject.
 
 - *Enterprise architecture cases*: [Integrating an acquired retailer](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/acquisition-integration/index.html)
+- *Data governance cases*: [One customer behind two accounts](https://cesarcastrocuba.github.io/docforge-data-governance/site/one-customer/index.html)
