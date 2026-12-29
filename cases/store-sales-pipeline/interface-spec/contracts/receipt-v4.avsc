@@ -1,0 +1,193 @@
+{
+  "type": "record",
+  "name": "Receipt",
+  "namespace": "com.example.quillmere.storesales.v4",
+  "doc": "A completed sale or return at a till, with its discount rounding stated",
+  "fields": [
+    {
+      "name": "eventId",
+      "type": {
+        "type": "string",
+        "logicalType": "uuid"
+      },
+      "doc": "Unique per event; the key for de-duplication"
+    },
+    {
+      "name": "storeId",
+      "type": "string",
+      "doc": "Four-character store code"
+    },
+    {
+      "name": "tillId",
+      "type": "string"
+    },
+    {
+      "name": "laneType",
+      "type": {
+        "type": "enum",
+        "name": "LaneType",
+        "symbols": [
+          "staffed",
+          "self_checkout"
+        ]
+      },
+      "doc": "Since version 2"
+    },
+    {
+      "name": "cashierId",
+      "type": [
+        "null",
+        "string"
+      ],
+      "default": null,
+      "doc": "Absent on self-checkout lanes (since version 2)"
+    },
+    {
+      "name": "receiptId",
+      "type": "string",
+      "doc": "Unique per store and business date"
+    },
+    {
+      "name": "businessDate",
+      "type": {
+        "type": "int",
+        "logicalType": "date"
+      },
+      "doc": "The store's trading day in local time"
+    },
+    {
+      "name": "eventTime",
+      "type": "string",
+      "doc": "When the receipt closed: the store's local time with its UTC offset, ISO 8601"
+    },
+    {
+      "name": "currency",
+      "type": {
+        "type": "enum",
+        "name": "Currency",
+        "symbols": [
+          "EUR",
+          "CHF"
+        ]
+      }
+    },
+    {
+      "name": "discountRounding",
+      "type": {
+        "type": "enum",
+        "name": "DiscountRounding",
+        "symbols": [
+          "line",
+          "basket"
+        ]
+      },
+      "doc": "Added in version 4"
+    },
+    {
+      "name": "paymentToken",
+      "type": [
+        "null",
+        "string"
+      ],
+      "default": null,
+      "doc": "Token of the payment provider; never a card number"
+    },
+    {
+      "name": "lines",
+      "type": {
+        "type": "array",
+        "items": {
+          "type": "record",
+          "name": "Line",
+          "fields": [
+            {
+              "name": "lineNo",
+              "type": "int"
+            },
+            {
+              "name": "sku",
+              "type": "string",
+              "doc": "Sellable variant"
+            },
+            {
+              "name": "quantity",
+              "type": {
+                "type": "bytes",
+                "logicalType": "decimal",
+                "precision": 9,
+                "scale": 3
+              },
+              "doc": "Units or kilograms; negative on returns"
+            },
+            {
+              "name": "unitPrice",
+              "type": {
+                "type": "bytes",
+                "logicalType": "decimal",
+                "precision": 12,
+                "scale": 2
+              },
+              "doc": "Gross unit price before discount"
+            },
+            {
+              "name": "discountAmount",
+              "type": {
+                "type": "bytes",
+                "logicalType": "decimal",
+                "precision": 12,
+                "scale": 2
+              },
+              "doc": "Discount of this line, positive"
+            },
+            {
+              "name": "lineAmount",
+              "type": {
+                "type": "bytes",
+                "logicalType": "decimal",
+                "precision": 12,
+                "scale": 2
+              },
+              "doc": "quantity x unitPrice - discountAmount"
+            },
+            {
+              "name": "taxes",
+              "type": {
+                "type": "array",
+                "items": {
+                  "type": "record",
+                  "name": "Tax",
+                  "fields": [
+                    {
+                      "name": "code",
+                      "type": "string"
+                    },
+                    {
+                      "name": "rate",
+                      "type": {
+                        "type": "bytes",
+                        "logicalType": "decimal",
+                        "precision": 5,
+                        "scale": 2
+                      },
+                      "doc": "Tax rate in percent"
+                    },
+                    {
+                      "name": "amount",
+                      "type": {
+                        "type": "bytes",
+                        "logicalType": "decimal",
+                        "precision": 12,
+                        "scale": 2
+                      }
+                    }
+                  ]
+                }
+              },
+              "doc": "Tax components of the line (version 3); one entry in most countries"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

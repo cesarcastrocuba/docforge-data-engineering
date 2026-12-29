@@ -16,7 +16,7 @@ consumers:
 style: "event"
 contract: "contracts/store-sales.yaml"
 sla:
-  availability: "95% of events within 30 seconds of the sale; all within 24 hours, including offline stores"
+  availability: "Not promised separately; see freshness and completeness in the service levels"
   latency_p95_ms: 30000
   throughput: "About 120 events per second at the Saturday peak (illustrative)"
 language: "en"
@@ -31,6 +31,7 @@ document_control:
     - "Finance controller"
     - "Owners of the 14 consumers"
   approvers:
+    - "Point-of-sale lead"
     - "Head of the data platform"
   history:
     - version: "1.0.0"
@@ -59,7 +60,7 @@ Store sales leave about 220 stores, 40 of them from the acquired Vantmoor chain,
 
 - **Provider:** the point-of-sale team. It owns the till software, the gateway that publishes the events and this contract.
 - **Consumers:** the 14 listed above. Each has declared the fields it reads (@sec-declarations). A new consumer declares before its first read.
-- **Contract file:** the AsyncAPI file `contracts/store-sales.yaml`. The schemas themselves live in the registry. Where a schema and this text differ, this text decides on meaning and the registry on structure.
+- **Contract file:** the AsyncAPI file `contracts/store-sales.yaml`, with the Avro schemas `contracts/receipt-v4.avsc` and `contracts/receipt-v3.avsc`. The registry holds the same schemas. Where a schema and this text differ, this text decides on meaning and the registry on structure.
 - **Not part of it:** the till files of the night, which feed sales history and are covered by the decision record on its layout.
 
 We weighed two other answers before writing a contract. Fourteen private defensive checks would not see a change of meaning. Freezing the format would have stopped self-checkout, which the stores needed [@till-handbook-12-6].
@@ -73,23 +74,23 @@ type: dataflow
 id: fig-contract
 orientation: portrait
 title: "From the till to fourteen consumers, with the checks of the contract"
-alt: "Tills send receipts to the point-of-sale gateway. The gateway's build checks each new schema against the registry and against the consumer declarations. The gateway publishes every receipt to the current topic and, during an overlap, also to the previous one. Consumers read the topic. The gateway also sends each store's daily till totals, and a daily reconciliation compares them with the events."
+alt: "Tills send receipts to the point-of-sale gateway. The gateway's build checks each new schema against the registry and against the consumer declarations. The gateway publishes every receipt to the current topic and, during an overlap, also to the previous one; from 2 to 8 April 2029 also to version 2. Consumers read the topic. The gateway also sends each store's daily till totals, and a daily reconciliation compares them with the events."
 elements:
   - {id: till, kind: external, label: "Tills in about 220 stores", at: [0, 0]}
   - {id: gw, kind: process, label: "1. Point-of-sale gateway", at: [1, 0]}
   - {id: reg, kind: store, label: "D1 Registry and declarations", at: [0, 1]}
-  - {id: v3, kind: store, label: "D2 store-sales.v4", at: [2, 0]}
-  - {id: v2, kind: store, label: "D3 store-sales.v3, overlap only", at: [2, 1]}
+  - {id: v4, kind: store, label: "D2 store-sales.v4", at: [2, 0]}
+  - {id: v3, kind: store, label: "D3 store-sales.v3 (v2 to 8 April), overlap only", at: [2, 1]}
   - {id: cons, kind: external, label: "14 consumers", at: [3, 0]}
   - {id: rec, kind: process, label: "2. Daily reconciliation", at: [1, 1]}
   - {id: own, kind: external, label: "Point-of-sale team, finance", at: [1, 2]}
 relations:
   - {from: till, to: gw, label: "Receipts"}
   - {from: gw, to: reg, label: "Schema check in build"}
-  - {from: gw, to: v3, label: "Every receipt"}
-  - {from: gw, to: v2, label: "During 90 days"}
-  - {from: v3, to: cons, label: "Read"}
-  - {from: v3, to: rec, label: "Sums per store"}
+  - {from: gw, to: v4, label: "Every receipt"}
+  - {from: gw, to: v3, label: "During 90 days"}
+  - {from: v4, to: cons, label: "Read"}
+  - {from: v4, to: rec, label: "Sums per store"}
   - {from: gw, to: rec, label: "Daily till totals"}
   - {from: rec, to: own, label: "Differences"}
 ```
@@ -108,11 +109,11 @@ A sale and a return are both receipts. A return carries negative quantities and 
 | :--- | :--- | :--- |
 | eventId | UUID | Unique per event; the key for de-duplication |
 | storeId, tillId | Text | Store code and till within the store |
-| laneType | staffed or self-checkout | Since version 2 |
+| laneType | staffed or self_checkout | Since version 2 |
 | cashierId | Text, optional | Absent on self-checkout lanes since version 2 |
 | receiptId | Text | Unique per store and business date |
 | businessDate | Date | The store's trading day in local time; a sale after midnight before closing belongs to the day that opened |
-| eventTime | Timestamp with offset | When the receipt closed, in UTC with the store's offset |
+| eventTime | Timestamp with offset | When the receipt closed: the store's local time with its UTC offset (ISO 8601, e.g. 2029-04-02T18:05:12+02:00) |
 | currency | EUR or CHF | The store's currency |
 | discountRounding | line or basket | Since version 4 |
 | paymentToken | Text | The payment provider's token; never a card number |
@@ -224,7 +225,7 @@ Margin figures shifted by about 0.2% in the stores with the new release. A finan
 
 : What version 4 changed [@till-handbook-12-6] [@till-assumptions] {#tbl-changes}
 
-The rounding change is republished as a new major version beside the old one, as the contract requires for a change of meaning [@till-handbook-12-6]. Version 3 stays on its topic until 1 July 2029, still rounded per line as version 3 promised: for stores that now round per basket, the point-of-sale gateway recomputes each line's discount at line level before publishing to version 3. Basket rounding appears only in version 4. Consumers that compute margins or discounts move first: the margin model and finance have committed to read version 4 by 30 April [@till-assumptions].
+The rounding change is republished as a new major version beside the old one, as the contract requires for a change of meaning [@till-handbook-12-6]. Version 3 stays on its topic until 1 July 2029, still rounded per line as version 3 promised: for stores that now round per basket, the point-of-sale gateway recomputes each line's discount at line level before publishing to version 3. Basket rounding appears only in version 4. From 2 to 8 April 2029 the gateway writes three topics; version 2, like version 3, receives discounts recomputed per line. Consumers that compute margins or discounts move first: the margin model and finance have committed to read version 4 by 30 April [@till-assumptions].
 
 **From 2 May 2028 to this version.**
 

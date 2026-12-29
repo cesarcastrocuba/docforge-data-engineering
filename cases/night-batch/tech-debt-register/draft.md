@@ -32,7 +32,7 @@ document_control:
 
 # Context and Scope {#sec-context}
 
-In 2028 the platform switched off three old systems: the shared scheduler in August, the Hadoop cluster on 30 September and the on-premises warehouse on 31 October [@night-assumptions]. The night batch now runs as 64 graphs. Reports are ready by 06:00 on about 98% of days, and nights on incomplete data have fallen from about two a week to about one a quarter [@night-handbook-9-6]. Of Hadoop's 312 jobs, 121 had no consumer and were retired, 140 became SQL models and 51 became Spark jobs [@night-handbook-7-5].
+In 2028 the platform switched off three old systems: the shared scheduler in August, the Hadoop cluster on 30 September and the on-premises warehouse on 31 October [@night-assumptions]. The night batch now runs as 64 graphs. Reports are ready by 06:00 on about 98% of days, and nights on incomplete data have fallen from about two a week to about one a quarter [@night-handbook-9-6]. Of Hadoop's 412 jobs, 252 had no consumer and were retired, 109 became SQL models and 51 became Spark jobs [@night-handbook-7-5].
 
 The moves were made under dates, and dates make debt. This register records what we left behind, so that it is repaid on purpose and not found in the next incident.
 

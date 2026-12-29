@@ -1,6 +1,6 @@
 ---
 title: Nothing failed, everything was late
-summary: Four hundred and ten jobs chained by the clock, a Spark job that ran nine hours, three hundred Hadoop jobs and an ETL tool with eleven hundred more. Three documents follow the platform team as it replaces each of them, and show why the worst faults of a batch are the ones that never fail.
+summary: Four hundred and ten jobs chained by the clock, a Spark job that ran nine hours, four hundred Hadoop jobs and an ETL tool with eleven hundred more. Three documents follow the platform team as it replaces each of them, and show why the worst faults of a batch are the ones that never fail.
 source:
   title: Data Engineering Handbook
   url: https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch09-orchestration-and-workflows.qmd
@@ -36,7 +36,7 @@ inherited the night batch, to May 2030, when the last old tool had been switched
 | Reports ready by 06:00 | About 85% of days *(handbook 9.6)* |
 | Manual reruns | About 40 a month *(handbook 9.6)* |
 | Basket-affinity job | About nine hours on 40 machines; often after its 07:00 deadline; about 140,000 euros a year *(handbook 7.6)* |
-| Hadoop cluster | 312 jobs *(handbook 7.5)* |
+| Hadoop cluster | 412 jobs *(handbook 7.5)* |
 | Warehouse ETL tool | About 1,150 jobs; two specialists, one retiring within two years *(handbook 23.6)* |
 
 ## 4. The problem
@@ -125,7 +125,7 @@ backfill timeline are illustrative; `assumptions.yaml` lists them.
 - **18 April 2028.** A backfill of 90 days started 90 queries at once on a replica of the warehouse management database. Picking in the distribution center started 40 minutes late, and about 300 store deliveries left late *(handbook 9.6; date assumed)*.
 - **19 June 2028.** A template upgrade reset the basket job's salt count to one. The job ran seven hours for four nights without failing *(handbook 7.6; date assumed)*.
 - **21 August 2028.** The old scheduler was switched off in month eleven. Reports were ready by 06:00 on about 98% of days *(handbook 9.6; date assumed)*.
-- **30 September 2028.** Hadoop was switched off. Of its 312 jobs, 121 had no consumer, 140 became SQL models and 51 Spark jobs *(handbook 7.5; date from the data architecture examples)*.
+- **30 September 2028.** Hadoop was switched off. Of its 412 jobs, 252 had no consumer, 109 became SQL models and 51 Spark jobs *(handbook 7.5; date from the data architecture examples)*.
 - **24 March 2030.** The ETL tool was switched off on a Sunday in the sixteenth month. On Monday no consumer noticed *(handbook 23.6; date assumed)*.
 - **May 2030.** A partner reported that an annual rebate file had not arrived. Its job ran at the end of May, and the partner collected each file only the following May. At the job's wave usage check in mid-May 2029, the last read of its output was just over twelve months old, so it had been retired as unused. It was rebuilt from the archived metadata in two days, and the file arrived a week late *(handbook 23.6; dates assumed)*.
 

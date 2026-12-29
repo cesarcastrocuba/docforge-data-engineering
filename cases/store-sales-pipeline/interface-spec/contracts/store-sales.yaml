@@ -1,4 +1,4 @@
-asyncapi: 3.0.0
+asyncapi: 3.1.0
 info:
   title: STORE-SALES
   version: 4.0.0
@@ -6,8 +6,10 @@ info:
     Sales and returns completed at the tills of about 220 stores. Schemas are Avro,
     registered per topic with full compatibility (backward and forward) checked in the
     producer's build, because consumers upgrade later than the producer.
-    Decimal amounts are Avro decimal logical types; this file shows them as strings
-    with their precision and scale, as the JSON form of the schema carries them.
+    The Avro schemas are the files receipt-v4.avsc and receipt-v3.avsc beside this
+    file; amounts are Avro decimal logical types with scale 2, quantities with scale 3.
+    From 2 to 8 April 2029 the gateway writes three topics (v2, v3 and v4); version 2,
+    like version 3, receives discounts recomputed per line. Version 2 is not described here.
     Delivery is at least once: every consumer de-duplicates by eventId. The semantics
     of every amount are in the interface specification, which decides where this file
     and the text differ.
@@ -58,55 +60,21 @@ components:
   messages:
     SaleCompleted:
       name: SaleCompleted
-      payload: {$ref: "#/components/schemas/Receipt"}
+      payload:
+        schemaFormat: "application/vnd.apache.avro;version=1.9.0"
+        schema: {$ref: "./receipt-v4.avsc"}
     ReturnCompleted:
       name: ReturnCompleted
-      payload: {$ref: "#/components/schemas/Receipt"}
+      payload:
+        schemaFormat: "application/vnd.apache.avro;version=1.9.0"
+        schema: {$ref: "./receipt-v4.avsc"}
     SaleCompletedV3:
       name: SaleCompletedV3
-      payload: {$ref: "#/components/schemas/ReceiptV3"}
+      payload:
+        schemaFormat: "application/vnd.apache.avro;version=1.9.0"
+        schema: {$ref: "./receipt-v3.avsc"}
     ReturnCompletedV3:
       name: ReturnCompletedV3
-      payload: {$ref: "#/components/schemas/ReceiptV3"}
-  schemas:
-    Receipt:
-      type: object
-      required: [eventId, storeId, tillId, laneType, receiptId, businessDate, eventTime, currency, discountRounding, lines]
-      properties:
-        eventId: {type: string, format: uuid}
-        storeId: {type: string, description: "Four-character store code"}
-        tillId: {type: string}
-        laneType: {type: string, enum: [staffed, self-checkout]}
-        cashierId: {type: string, description: "Absent on self-checkout lanes (since version 2)"}
-        receiptId: {type: string}
-        businessDate: {type: string, format: date, description: "Store's trading day in local time"}
-        eventTime: {type: string, format: date-time, description: "UTC with offset"}
-        currency: {type: string, enum: [EUR, CHF]}
-        discountRounding: {type: string, enum: [line, basket], description: "Added in version 4"}
-        paymentToken: {type: string, description: "Token of the payment provider; never a card number"}
-        lines:
-          type: array
-          items: {$ref: "#/components/schemas/Line"}
-    Line:
-      type: object
-      required: [lineNo, sku, quantity, unitPrice, discountAmount, lineAmount, taxes]
-      properties:
-        lineNo: {type: integer}
-        sku: {type: string}
-        quantity: {type: string, description: "Decimal(9,3); negative on returns"}
-        unitPrice: {type: string, description: "Decimal(12,2), gross, before discount"}
-        discountAmount: {type: string, description: "Decimal(12,2), positive"}
-        lineAmount: {type: string, description: "Decimal(12,2) = quantity x unitPrice - discountAmount"}
-        taxes:
-          type: array
-          description: "Tax components of the line (version 3); one entry in most countries"
-          items:
-            type: object
-            required: [code, rate, amount]
-            properties:
-              code: {type: string}
-              rate: {type: string}
-              amount: {type: string, description: "Decimal(12,2)"}
-    ReceiptV3:
-      type: object
-      description: "As Receipt, without discountRounding; every discount rounded per line"
+      payload:
+        schemaFormat: "application/vnd.apache.avro;version=1.9.0"
+        schema: {$ref: "./receipt-v3.avsc"}

@@ -82,11 +82,11 @@ relations:
   - {from: table, to: ana, label: "Queries"}
 ```
 
-The table moves to an open table format, so compaction and sorting run as maintenance and not as code in each load [@till-handbook-2-6]. The nightly load, about 2.4 million lines, writes four files instead of 220; maintenance compacts them into files of a few hundred megabytes [@till-handbook-2-6] [@till-assumptions].
+The table stays as Parquet files in date folders; a nightly job compacts them. A later move to the platform's open table format will turn compaction and sorting into table maintenance [@till-handbook-2-6]. The nightly load, about 2.4 million lines, writes four files instead of 220; the compaction job keeps them at a few hundred megabytes [@till-handbook-2-6] [@till-assumptions].
 
 ## Consequences {#sec-consequences}
 
-- Good: history shrinks from about 4.6 TB to an expected 0.5 TB, and a month query should take under a minute.
+- Good: history shrinks from about 4.6 TB to about 0.35 TB (4.2 GB a month over 84 months), and a month query should take under a minute.
 - Good: the raw zone keeps 13 months of till files and the old text table keeps earlier years, so a later fault in the parser can be repaired by rewriting history.
 - Bad: rewriting seven years costs one long cluster run, about 31 hours [@till-handbook-2-6].
 - Bad: the parser becomes code that we own, with the dialects of every till system in it.
@@ -115,7 +115,7 @@ These checks were the ones that passed. @sec-more_information records the check 
 ## Option 3: Parquet with Zstandard, partitioned by date, sorted by store and product
 
 - Good: smallest and fastest for our filters.
-- Good: sort order and file size can be kept by table maintenance.
+- Good: sort order and file size can be kept by a compaction job, later by table maintenance.
 - Bad: the sort costs time in each load; about four minutes a night in our test [@till-assumptions].
 
 # More Information {#sec-more_information}
@@ -128,7 +128,7 @@ These checks were the ones that passed. @sec-more_information records the check 
 | Typical month query | 12 min | 40 s |
 | Bytes read by typical query | 54 GB | 1.3 GB |
 | Daily files in the table | 220 | 4 |
-| Storage cost of the table per year | about 4,100 EUR | about 400 EUR |
+| Storage cost of the table per year | about 4,100 EUR | about 310 EUR |
 
 : Results; all values from the handbook [@till-handbook-2-6] {#tbl-results}
 
@@ -138,7 +138,7 @@ The work took 13 engineer-days and 31 hours of cluster time [@till-handbook-2-6]
 
 On 20 December 2027 a finance analyst reconciled the year's sales against the general ledger. The new table was 1,184 euros lower over seven years [@till-handbook-2-6]. The difference was tiny in proportion. Finance does not accept unexplained differences of any size.
 
-Discount lines from the acquired chain's tills carry amounts with three decimals. The parser read them as floating-point numbers and rounded to two decimals afterward. A halfway value such as 0.145 is stored in binary slightly below 0.145, so it became 0.14 instead of 0.15. The tills round half up, so each of about 118,400 such lines in seven years came out one cent short [@till-handbook-2-6]. Our confirmation had counted rows and looked at samples. Neither can see a cent.
+Discount lines written by the acquired chain's old tills, from 1 November 2024 until their replacement in 2026, carry amounts with three decimals. The parser read them as floating-point numbers and rounded to two decimals afterward. A halfway value such as 0.145 is stored in binary slightly below 0.145, so it became 0.14 instead of 0.15. The tills round half up. About 118,400 halfway values whose binary form fell just below the decimal came out one cent short; the others rounded correctly [@till-handbook-2-6]. Our confirmation had counted rows and looked at samples. Neither can see a cent.
 
 | Check | Before the amendment | After the amendment |
 | :--- | :--- | :--- |
@@ -153,4 +153,4 @@ History was rewritten over the weekend of 8 and 9 January 2028: from raw files f
 
 The decision itself is unchanged. The amendment adds a decision driver that should have been first: **a load is correct when its money agrees, not when its rows do.** The finance controller now signs every change to the parser [@till-assumptions].
 
-**Amendment of 20 March 2028: the sum check stops a load.** On 14 March 2028 the sum check failed for one store. Its new till firmware wrote every amount with three decimals [@till-handbook-2-6] [@till-assumptions]. The load stopped, as intended. The parser now accepts three decimals only on the discount lines of the acquired chain's tills, whose rounding rule is known; any other amount with more than two decimals stops the load, with a message to the point-of-sale team.
+**Amendment of 20 March 2028: the sum check stops a load.** On 14 March 2028 the sum check failed for one store. Its new till firmware wrote every amount with three decimals [@till-handbook-2-6] [@till-assumptions]. The load stopped, as intended. The parser now accepts three decimals only on discount lines from the acquired chain's old tills before October 2026, whose rounding rule is known; any other amount with more than two decimals stops the load, with a message to the point-of-sale team.
