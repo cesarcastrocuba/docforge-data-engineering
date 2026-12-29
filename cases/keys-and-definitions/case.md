@@ -16,8 +16,9 @@ Handbook* named in brackets. Figures marked *(assumed)* are illustrative and lis
 ## 1. Enterprise and background
 
 Quillmere Retail Group had three versions of sales: the old warehouse, the online division's Hadoop
-tables and the acquired chain's reports, each with its own calendar, product hierarchy and store list
-*(handbook 4.6)*. The chief data officer asked for one sales model on the new lakehouse within a
+tables and the acquired chain's report history. Each had its own calendar, product hierarchy and
+store list *(handbook 4.6)*. The acquired chain's reporting was switched off in April 2025, so its
+history was frozen. The chief data officer asked for one sales model on the new lakehouse within a
 quarter. This case follows that model and two things built around it, from October 2027 to March
 2029: the definition of net sales, and a change to the order database that the model reads.
 

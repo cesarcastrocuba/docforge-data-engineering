@@ -1,10 +1,10 @@
 ---
 title: The cent that came back
-summary: Store sales leave 220 tills every night and reach fourteen consumers. Three documents follow them through a new file layout, a new way of ingesting two hundred sources and a contract with the point-of-sale team, and show where a number changed on the way although every check was green.
+summary: Store sales leave the tills of 220 stores every night and reach fourteen consumers. Three documents follow them through a new file layout, a new way of ingesting two hundred sources and a contract with the point-of-sale team, and show where a number changed on the way although every check was green.
 source:
   title: Data Engineering Handbook
   url: https://github.com/cesarcastrocuba/handbook-data-engineering/blob/main/manuscript/chapters/ch02-data-formats-serialization.qmd
-  section: "2.3, 2.6, 5.3, 5.6, 12.3, 12.6"
+  section: "1.6, 2.2, 2.3, 2.6, 5.3, 5.6, 12.3, 12.6"
 ---
 # The cent that came back
 
@@ -121,9 +121,10 @@ fields are illustrative; `assumptions.yaml` lists them.
 - **November to December 2027.** History was rewritten in sorted columnar files with Zstandard.
   Size fell from 4.6 TB to 0.35 TB and a month query from 12 minutes to 40 seconds *(handbook 2.6)*.
 - **20 December 2027.** Finance found the new table 1,184 euros lower than the ledger over seven
-  years. Three-decimal discount lines from the acquired chain had been read as floating-point numbers and rounded down. After the fix, history, rewritten again over a January weekend, matched to
+  years. Three-decimal discount lines from the acquired chain's old tills, in use from November 2024 until 2026, had been read as floating-point numbers and rounded down. After the fix, history, rewritten again over a January weekend, matched to
   the cent for the first time; the old text table had been 37 euros off as well *(handbook 2.6; dates assumed)*.
 - **March 2028.** The new sum check caught a store whose new till firmware wrote every amount with three decimals *(handbook 2.6)*.
+- **Before May 2028.** The sales events moved from JSON to Avro with a registry; field names had been 60 % of each message *(handbook 2.3)*.
 - **2 May 2028.** The store sales contract took effect, with consumer declarations and a 90-day
   overlap for breaking changes *(handbook 12.6; date assumed)*.
 - **18 July 2028.** A customer was still receiving a newsletter three weeks after withdrawing consent.

@@ -32,7 +32,7 @@ document_control:
 
 # Scope {#sec-scope}
 
-This document describes the one sales model of the lakehouse. It replaces three: the old warehouse, the online division's Hadoop tables and the acquired chain's reports, each with its own calendar, product hierarchy and store list [@keys-handbook-4-6]. The model covers about 220 own stores and 62 franchise stores, about 240,000 sellable variants, seven years of history and the loyalty members. It feeds finance, merchandising and store reports, and later the semantic layer [@keys-handbook-4-6].
+This document describes the one sales model of the lakehouse. It replaces three: the old warehouse, the online division's Hadoop tables and the acquired chain's report history, each with its own calendar, product hierarchy and store list [@keys-handbook-4-6]. That history has been frozen since the acquired chain's reporting was switched off in April 2025. The model covers about 220 own stores and 62 franchise stores, about 240,000 sellable variants, seven years of history and the loyalty members. It feeds finance, merchandising and store reports, and later the semantic layer [@keys-handbook-4-6].
 
 It is written for the engineers who change the model, the analysts who query it and the owners of systems that receive extracts from it.
 
