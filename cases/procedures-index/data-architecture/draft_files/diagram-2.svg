@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430.0 440.0" width="430.0pt" height="440.0pt" role="img">
+<title>Diagram</title>
+<desc>Change feeds from the drives and the document system report changed content and permissions. Changed documents are extracted with a layout-aware extractor, split by structure with headers and embedded with a cached, versioned model. Passages with permission fields are upserted into the index; removed documents are deleted. A weekly reconciliation compares the index with the sources.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="100.0" y1="91.8" x2="100.0" y2="170.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,170.0 96.0,162.0 104.0,162.0" fill="#707070"/>
+<line x1="180.0" y1="70.0" x2="270.0" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="270.0,70.0 262.0,74.0 262.0,66.0" fill="#707070"/>
+<line x1="100.0" y1="270.0" x2="100.0" y2="320.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,320.0 96.0,312.0 104.0,312.0" fill="#707070"/>
+<line x1="147.3" y1="339.2" x2="303.9" y2="237.0" stroke="#707070" stroke-width="1"/>
+<polygon points="303.9,237.0 299.4,244.7 295.0,238.0" fill="#707070"/>
+<line x1="160.0" y1="370.0" x2="250.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="250.0,370.0 242.0,374.0 242.0,366.0" fill="#707070"/>
+<line x1="330.0" y1="120.0" x2="330.0" y2="203.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,203.0 326.0,195.0 334.0,195.0" fill="#707070"/>
+<rect x="20.0" y="48.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">14 drives and document</text>
+<text x="100.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">system</text>
+<ellipse cx="100.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Extract</text>
+<text x="100.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">and chunk</text>
+<ellipse cx="330.0" cy="70.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3. Weekly rec</text>
+<text x="330.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">onciliation</text>
+<ellipse cx="100.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Embed, add</text>
+<text x="100.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">permissions</text>
+<path d="M 410.0,203.0 L 250.0,203.0 L 250.0,237.0 L 410.0,237.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Procedures index</text>
+<path d="M 410.0,353.0 L 250.0,353.0 L 250.0,387.0 L 410.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 Lineage of runs</text>
+<text x="151.2" y="133.9" font-size="8.0" text-anchor="middle" fill="#444444">Changes, every 10 min</text>
+<text x="225.0" y="64.0" font-size="8.0" text-anchor="middle" fill="#444444">Full listing</text>
+<text x="122.6" y="298.0" font-size="8.0" text-anchor="middle" fill="#444444">Passages</text>
+<text x="213.1" y="266.9" font-size="8.0" text-anchor="middle" fill="#444444">Upserts,</text>
+<text x="213.1" y="276.9" font-size="8.0" text-anchor="middle" fill="#444444">deletes</text>
+<text x="205.0" y="364.0" font-size="8.0" text-anchor="middle" fill="#444444">Run events</text>
+<text x="350.4" y="164.5" font-size="8.0" text-anchor="middle" fill="#444444">Repairs</text>
+</g>
+</svg>

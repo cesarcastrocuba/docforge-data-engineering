@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430.0 561.8" width="430.0pt" height="561.8pt" role="img">
+<title>Diagram</title>
+<desc>The orchestrator starts 90 intervals of the backfill at once. Each sends a heavy query to the warehouse management replica. The replica falls behind in replication, and replication makes the primary wait for the replica under load, so its writes slow down. Hand scanners in the distribution center wait for the primary and time out.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="250.0" y1="70.0" x2="160.0" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="160.0,70.0 168.0,66.0 168.0,74.0" fill="#707070"/>
+<line x1="100.0" y1="120.0" x2="100.0" y2="203.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,203.0 96.0,195.0 104.0,195.0" fill="#707070"/>
+<line x1="180.0" y1="220.0" x2="270.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="270.0,220.0 262.0,224.0 262.0,216.0" fill="#707070"/>
+<line x1="330.0" y1="270.0" x2="330.0" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,353.0 326.0,345.0 334.0,345.0" fill="#707070"/>
+<line x1="250.0" y1="370.0" x2="160.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="160.0,370.0 168.0,366.0 168.0,374.0" fill="#707070"/>
+<line x1="100.0" y1="420.0" x2="100.0" y2="498.2" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,498.2 96.0,490.2 104.0,490.2" fill="#707070"/>
+<rect x="250.0" y="48.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Engineer: backfill of 90</text>
+<text x="330.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">days</text>
+<ellipse cx="100.0" cy="70.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1.</text>
+<text x="100.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Orchestrator:</text>
+<path d="M 180.0,203.0 L 20.0,203.0 L 20.0,237.0 L 180.0,237.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Warehouse replica</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2.</text>
+<text x="330.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Replication:</text>
+<path d="M 410.0,353.0 L 250.0,353.0 L 250.0,387.0 L 410.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 Warehouse primary</text>
+<ellipse cx="100.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3. Warehouse</text>
+<text x="100.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">management</text>
+<rect x="20.0" y="498.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="517.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Hand scanners, morning</text>
+<text x="100.0" y="531.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">shift</text>
+<text x="205.0" y="54.0" font-size="8.0" text-anchor="middle" fill="#444444">05:30, no</text>
+<text x="205.0" y="64.0" font-size="8.0" text-anchor="middle" fill="#444444">limit</text>
+<text x="140.2" y="164.5" font-size="8.0" text-anchor="middle" fill="#444444">90 heavy queries</text>
+<text x="225.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">Lag</text>
+<text x="359.2" y="314.5" font-size="8.0" text-anchor="middle" fill="#444444">Writes wait</text>
+<text x="205.0" y="364.0" font-size="8.0" text-anchor="middle" fill="#444444">Slow writes</text>
+<text x="122.6" y="462.1" font-size="8.0" text-anchor="middle" fill="#444444">Timeouts</text>
+</g>
+</svg>

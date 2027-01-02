@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430.0 561.8" width="430.0pt" height="561.8pt" role="img">
+<title>Diagram</title>
+<desc>The shared job template is upgraded and replaces the basket job's configuration file. The job reads its salt count from configuration and falls back to a default of one. One task again receives almost all online rows. The job finishes late but succeeds, and the app keeps showing the previous day's recommendations.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="250.0" y1="70.0" x2="160.0" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="160.0,70.0 168.0,66.0 168.0,74.0" fill="#707070"/>
+<line x1="100.0" y1="120.0" x2="100.0" y2="198.2" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,198.2 96.0,190.2 104.0,190.2" fill="#707070"/>
+<line x1="100.0" y1="241.8" x2="100.0" y2="320.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,320.0 96.0,312.0 104.0,312.0" fill="#707070"/>
+<line x1="100.0" y1="420.0" x2="100.0" y2="498.2" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,498.2 96.0,490.2 104.0,490.2" fill="#707070"/>
+<line x1="180.0" y1="520.0" x2="250.0" y2="520.0" stroke="#707070" stroke-width="1"/>
+<polygon points="250.0,520.0 242.0,524.0 242.0,516.0" fill="#707070"/>
+<rect x="250.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Platform engineer</text>
+<ellipse cx="100.0" cy="70.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Template</text>
+<text x="100.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">upgrade</text>
+<path d="M 180.0,198.2 L 20.0,198.2 L 20.0,241.8 L 180.0,241.8" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Job configuration,</text>
+<text x="100.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">replaced</text>
+<ellipse cx="100.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Basket</text>
+<text x="100.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">job: salt</text>
+<path d="M 180.0,498.2 L 20.0,498.2 L 20.0,541.8 L 180.0,541.8" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="517.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 Recommendations,</text>
+<text x="100.0" y="531.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">seven hours</text>
+<rect x="250.0" y="503.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">App: yesterday's data</text>
+<text x="205.0" y="54.0" font-size="8.0" text-anchor="middle" fill="#444444">New engine</text>
+<text x="205.0" y="64.0" font-size="8.0" text-anchor="middle" fill="#444444">version</text>
+<text x="131.4" y="162.1" font-size="8.0" text-anchor="middle" fill="#444444">Default file</text>
+<text x="133.6" y="283.9" font-size="8.0" text-anchor="middle" fill="#444444">No salt value</text>
+<text x="140.2" y="462.1" font-size="8.0" text-anchor="middle" fill="#444444">Late, no failure</text>
+<text x="215.0" y="504.0" font-size="8.0" text-anchor="middle" fill="#444444">Missed</text>
+<text x="215.0" y="514.0" font-size="8.0" text-anchor="middle" fill="#444444">07:00</text>
+</g>
+</svg>

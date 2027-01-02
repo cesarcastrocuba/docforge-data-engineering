@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660.0 557.0" width="660.0pt" height="557.0pt" role="img">
+<title>Diagram</title>
+<desc>Tills send receipts to the point-of-sale gateway. The gateway's build checks each new schema against the registry and against the consumer declarations. The gateway publishes every receipt to the current topic and, during an overlap, also to the previous one; from 2 to 8 April 2029 also to version 2. Consumers read the topic. The gateway also sends each store's daily till totals, and a daily reconciliation compares them with the events.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="100.0" y1="91.8" x2="100.0" y2="170.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,170.0 96.0,162.0 104.0,162.0" fill="#707070"/>
+<line x1="147.3" y1="189.2" x2="296.6" y2="91.8" stroke="#707070" stroke-width="1"/>
+<polygon points="296.6,91.8 292.1,99.5 287.8,92.8" fill="#707070"/>
+<line x1="100.0" y1="270.0" x2="100.0" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,353.0 96.0,345.0 104.0,345.0" fill="#707070"/>
+<line x1="147.3" y1="250.8" x2="296.6" y2="348.2" stroke="#707070" stroke-width="1"/>
+<polygon points="296.6,348.2 287.8,347.2 292.1,340.5" fill="#707070"/>
+<line x1="100.0" y1="387.0" x2="100.0" y2="503.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,503.0 96.0,495.0 104.0,495.0" fill="#707070"/>
+<line x1="126.1" y1="353.0" x2="282.7" y2="250.8" stroke="#707070" stroke-width="1"/>
+<polygon points="282.7,250.8 278.2,258.5 273.9,251.8" fill="#707070"/>
+<line x1="160.0" y1="220.0" x2="270.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="270.0,220.0 262.0,224.0 262.0,216.0" fill="#707070"/>
+<line x1="390.0" y1="220.0" x2="480.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="480.0,220.0 472.0,224.0 472.0,216.0" fill="#707070"/>
+<rect x="20.0" y="48.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Tills in about 220</text>
+<text x="100.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">stores</text>
+<ellipse cx="100.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1.</text>
+<text x="100.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Point-of-sale</text>
+<path d="M 410.0,48.2 L 250.0,48.2 L 250.0,91.8 L 410.0,91.8" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Registry and</text>
+<text x="330.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">declarations</text>
+<path d="M 180.0,353.0 L 20.0,353.0 L 20.0,387.0 L 180.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 store-sales.v4</text>
+<path d="M 410.0,348.2 L 250.0,348.2 L 250.0,391.8 L 410.0,391.8" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D3 store-sales.v3 (v2 to</text>
+<text x="330.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">8 April), overlap only</text>
+<rect x="20.0" y="503.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">14 consumers</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Daily reco</text>
+<text x="330.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">nciliation</text>
+<rect x="480.0" y="198.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="560.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Point-of-sale team,</text>
+<text x="560.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">finance</text>
+<text x="122.6" y="133.9" font-size="8.0" text-anchor="middle" fill="#444444">Receipts</text>
+<text x="206.8" y="115.2" font-size="8.0" text-anchor="middle" fill="#444444">Schema check</text>
+<text x="206.8" y="125.2" font-size="8.0" text-anchor="middle" fill="#444444">in build</text>
+<text x="133.6" y="314.5" font-size="8.0" text-anchor="middle" fill="#444444">Every receipt</text>
+<text x="226.7" y="329.4" font-size="8.0" text-anchor="middle" fill="#444444">During 90</text>
+<text x="226.7" y="339.4" font-size="8.0" text-anchor="middle" fill="#444444">days</text>
+<text x="113.8" y="448.0" font-size="8.0" text-anchor="middle" fill="#444444">Read</text>
+<text x="229.5" y="256.2" font-size="8.0" text-anchor="middle" fill="#444444">Sums per</text>
+<text x="229.5" y="266.2" font-size="8.0" text-anchor="middle" fill="#444444">store</text>
+<text x="215.0" y="204.0" font-size="8.0" text-anchor="middle" fill="#444444">Daily till</text>
+<text x="215.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">totals</text>
+<text x="435.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">Differences</text>
+</g>
+</svg>

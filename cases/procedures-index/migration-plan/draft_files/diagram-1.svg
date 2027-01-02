@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430.0 590.0" width="430.0pt" height="590.0pt" role="img">
+<title>Diagram</title>
+<desc>Sources feed the ingestion pipeline, which writes every change to both index A with the old model and index B with the new model. Index B is built by full re-embedding, then evaluated with the test set and role tests. The alias switches from A to B, and the query service embeds questions with the model of the index behind the alias.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="100.0" y1="87.0" x2="100.0" y2="170.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,170.0 96.0,162.0 104.0,162.0" fill="#707070"/>
+<line x1="100.0" y1="270.0" x2="100.0" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,353.0 96.0,345.0 104.0,345.0" fill="#707070"/>
+<line x1="147.3" y1="250.8" x2="303.9" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="303.9,353.0 295.0,352.0 299.4,345.3" fill="#707070"/>
+<line x1="330.0" y1="387.0" x2="330.0" y2="470.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,470.0 326.0,462.0 334.0,462.0" fill="#707070"/>
+<line x1="270.0" y1="520.0" x2="180.0" y2="520.0" stroke="#707070" stroke-width="1"/>
+<polygon points="180.0,520.0 188.0,516.0 188.0,524.0" fill="#707070"/>
+<rect x="20.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">38,000 source documents</text>
+<ellipse cx="100.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Dual</text>
+<text x="100.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">writes from</text>
+<path d="M 180.0,353.0 L 20.0,353.0 L 20.0,387.0 L 180.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Index A, old model</text>
+<path d="M 410.0,353.0 L 250.0,353.0 L 250.0,387.0 L 410.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 Index B, new model</text>
+<ellipse cx="330.0" cy="520.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="517.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Test set</text>
+<text x="330.0" y="531.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">and role</text>
+<rect x="20.0" y="503.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Alias switch, Tuesday</text>
+<text x="120.4" y="131.5" font-size="8.0" text-anchor="middle" fill="#444444">Changes</text>
+<text x="129.2" y="314.5" font-size="8.0" text-anchor="middle" fill="#444444">Old vectors</text>
+<text x="237.8" y="286.2" font-size="8.0" text-anchor="middle" fill="#444444">New vectors</text>
+<text x="352.6" y="431.5" font-size="8.0" text-anchor="middle" fill="#444444">Passages</text>
+<text x="225.0" y="514.0" font-size="8.0" text-anchor="middle" fill="#444444">Go</text>
+</g>
+</svg>

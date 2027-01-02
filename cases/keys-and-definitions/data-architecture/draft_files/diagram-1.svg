@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650.6 480.0" width="650.6pt" height="480.0pt" role="img">
+<title>Diagram</title>
+<desc>The sales line fact refers to five dimensions: date, store, product, loyalty member and promotion, each by a surrogate key, plus the receipt or order number as a degenerate dimension. Store and product keep type 2 history; promotion is type 1.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="150.0" y1="98.3" x2="238.1" y2="172.5" stroke="#2D3748" stroke-width="1"/>
+<line x1="332.3" y1="128.0" x2="332.3" y2="160.0" stroke="#2D3748" stroke-width="1"/>
+<line x1="500.5" y1="110.3" x2="426.6" y2="172.6" stroke="#2D3748" stroke-width="1"/>
+<line x1="154.5" y1="379.2" x2="237.0" y2="320.2" stroke="#2D3748" stroke-width="1"/>
+<line x1="498.2" y1="378.6" x2="427.2" y2="324.5" stroke="#2D3748" stroke-width="1"/>
+<rect x="254.9" y="182.0" width="154.9" height="140.0" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<rect x="254.9" y="182.0" width="154.9" height="24.0" fill="#E2E8F0" stroke="#2D3748" stroke-width="1"/>
+<text x="332.3" y="198.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">sales_line</text>
+<text x="260.9" y="218.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">PK</text>
+<text x="286.9" y="218.5" font-size="8.5" font-weight="bold" text-anchor="start" fill="#2D3748">sales_line_key</text>
+<text x="260.9" y="230.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">FK</text>
+<text x="286.9" y="230.5" font-size="8.5" text-anchor="start" fill="#2D3748">date_key</text>
+<text x="260.9" y="242.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">FK</text>
+<text x="286.9" y="242.5" font-size="8.5" text-anchor="start" fill="#2D3748">store_version_key</text>
+<text x="260.9" y="254.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">FK</text>
+<text x="286.9" y="254.5" font-size="8.5" text-anchor="start" fill="#2D3748">product_version_key</text>
+<text x="260.9" y="266.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">FK</text>
+<text x="286.9" y="266.5" font-size="8.5" text-anchor="start" fill="#2D3748">member_key [0..1]</text>
+<text x="260.9" y="278.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">FK</text>
+<text x="286.9" y="278.5" font-size="8.5" text-anchor="start" fill="#2D3748">promotion_key [0..1]</text>
+<text x="286.9" y="290.5" font-size="8.5" text-anchor="start" fill="#2D3748">receipt_or_order_no</text>
+<text x="286.9" y="302.5" font-size="8.5" text-anchor="start" fill="#2D3748">quantity</text>
+<text x="286.9" y="314.5" font-size="8.5" text-anchor="start" fill="#2D3748">gross, discount, net, tax</text>
+<line x1="245.7" y1="179.0" x2="259.4" y2="181.4" stroke="#2D3748" stroke-width="1"/>
+<line x1="245.7" y1="179.0" x2="250.4" y2="192.1" stroke="#2D3748" stroke-width="1"/>
+<line x1="245.7" y1="179.0" x2="254.9" y2="186.7" stroke="#2D3748" stroke-width="1"/>
+<line x1="254.9" y1="186.7" x2="244.2" y2="177.7" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="241.1" cy="175.1" rx="4.0" ry="4.0" fill="#FFFFFF" stroke="#2D3748" stroke-width="1"/>
+<line x1="332.3" y1="170.0" x2="339.3" y2="182.0" stroke="#2D3748" stroke-width="1"/>
+<line x1="332.3" y1="170.0" x2="325.3" y2="182.0" stroke="#2D3748" stroke-width="1"/>
+<line x1="332.3" y1="170.0" x2="332.3" y2="182.0" stroke="#2D3748" stroke-width="1"/>
+<line x1="332.3" y1="182.0" x2="332.3" y2="168.0" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="332.3" cy="164.0" rx="4.0" ry="4.0" fill="#FFFFFF" stroke="#2D3748" stroke-width="1"/>
+<line x1="418.9" y1="179.0" x2="414.3" y2="192.1" stroke="#2D3748" stroke-width="1"/>
+<line x1="418.9" y1="179.0" x2="405.2" y2="181.4" stroke="#2D3748" stroke-width="1"/>
+<line x1="418.9" y1="179.0" x2="409.8" y2="186.8" stroke="#2D3748" stroke-width="1"/>
+<line x1="409.8" y1="186.8" x2="420.5" y2="177.7" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="423.5" cy="175.2" rx="4.0" ry="4.0" fill="#FFFFFF" stroke="#2D3748" stroke-width="1"/>
+<line x1="245.1" y1="314.4" x2="250.8" y2="301.7" stroke="#2D3748" stroke-width="1"/>
+<line x1="245.1" y1="314.4" x2="258.9" y2="313.1" stroke="#2D3748" stroke-width="1"/>
+<line x1="245.1" y1="314.4" x2="254.9" y2="307.4" stroke="#2D3748" stroke-width="1"/>
+<line x1="254.9" y1="307.4" x2="243.5" y2="315.5" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="240.2" cy="317.9" rx="4.0" ry="4.0" fill="#FFFFFF" stroke="#2D3748" stroke-width="1"/>
+<line x1="419.3" y1="318.4" x2="405.5" y2="316.7" stroke="#2D3748" stroke-width="1"/>
+<line x1="419.3" y1="318.4" x2="414.0" y2="305.6" stroke="#2D3748" stroke-width="1"/>
+<line x1="419.3" y1="318.4" x2="409.8" y2="311.1" stroke="#2D3748" stroke-width="1"/>
+<line x1="409.8" y1="311.1" x2="420.9" y2="319.6" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="424.1" cy="322.1" rx="4.0" ry="4.0" fill="#FFFFFF" stroke="#2D3748" stroke-width="1"/>
+<rect x="32.4" y="20.0" width="130.0" height="68.0" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<rect x="32.4" y="20.0" width="130.0" height="24.0" fill="#E2E8F0" stroke="#2D3748" stroke-width="1"/>
+<text x="97.4" y="36.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">date</text>
+<text x="38.4" y="56.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">PK</text>
+<text x="64.4" y="56.5" font-size="8.5" font-weight="bold" text-anchor="start" fill="#2D3748">date_key</text>
+<text x="64.4" y="68.5" font-size="8.5" text-anchor="start" fill="#2D3748">retail week</text>
+<text x="64.4" y="80.5" font-size="8.5" text-anchor="start" fill="#2D3748">holiday per country</text>
+<line x1="140.0" y1="97.7" x2="147.8" y2="88.6" stroke="#2D3748" stroke-width="1"/>
+<line x1="146.1" y1="102.9" x2="153.9" y2="93.7" stroke="#2D3748" stroke-width="1"/>
+<line x1="137.8" y1="88.0" x2="150.0" y2="98.3" stroke="#2D3748" stroke-width="1"/>
+<rect x="266.6" y="20.0" width="131.5" height="92.0" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<rect x="266.6" y="20.0" width="131.5" height="24.0" fill="#E2E8F0" stroke="#2D3748" stroke-width="1"/>
+<text x="332.3" y="36.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">store_version</text>
+<text x="272.6" y="56.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">PK</text>
+<text x="298.6" y="56.5" font-size="8.5" font-weight="bold" text-anchor="start" fill="#2D3748">store_version_key</text>
+<text x="298.6" y="68.5" font-size="8.5" text-anchor="start" fill="#2D3748">store_code (natural)</text>
+<text x="298.6" y="80.5" font-size="8.5" text-anchor="start" fill="#2D3748">region, format</text>
+<text x="298.6" y="92.5" font-size="8.5" text-anchor="start" fill="#2D3748">current_region</text>
+<text x="298.6" y="104.5" font-size="8.5" text-anchor="start" fill="#2D3748">valid_from, valid_to</text>
+<line x1="326.3" y1="120.0" x2="338.3" y2="120.0" stroke="#2D3748" stroke-width="1"/>
+<line x1="326.3" y1="128.0" x2="338.3" y2="128.0" stroke="#2D3748" stroke-width="1"/>
+<line x1="332.3" y1="112.0" x2="332.3" y2="128.0" stroke="#2D3748" stroke-width="1"/>
+<rect x="494.4" y="20.0" width="131.5" height="80.0" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<rect x="494.4" y="20.0" width="131.5" height="24.0" fill="#E2E8F0" stroke="#2D3748" stroke-width="1"/>
+<text x="560.2" y="36.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">product_version</text>
+<text x="500.4" y="56.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">PK</text>
+<text x="526.4" y="56.5" font-size="8.5" font-weight="bold" text-anchor="start" fill="#2D3748">product_version_key</text>
+<text x="526.4" y="68.5" font-size="8.5" text-anchor="start" fill="#2D3748">sku (natural)</text>
+<text x="526.4" y="80.5" font-size="8.5" text-anchor="start" fill="#2D3748">category, brand</text>
+<text x="526.4" y="92.5" font-size="8.5" text-anchor="start" fill="#2D3748">valid_from, valid_to</text>
+<line x1="502.7" y1="100.6" x2="510.5" y2="109.7" stroke="#2D3748" stroke-width="1"/>
+<line x1="496.6" y1="105.7" x2="504.3" y2="114.9" stroke="#2D3748" stroke-width="1"/>
+<line x1="512.7" y1="100.0" x2="500.5" y2="110.3" stroke="#2D3748" stroke-width="1"/>
+<rect x="20.0" y="392.0" width="154.9" height="56.0" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<rect x="20.0" y="392.0" width="154.9" height="24.0" fill="#E2E8F0" stroke="#2D3748" stroke-width="1"/>
+<text x="97.4" y="408.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">loyalty_member</text>
+<text x="26.0" y="428.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">PK</text>
+<text x="52.0" y="428.5" font-size="8.5" font-weight="bold" text-anchor="start" fill="#2D3748">member_key (pseudonymous)</text>
+<text x="52.0" y="440.5" font-size="8.5" text-anchor="start" fill="#2D3748">segment, home store</text>
+<line x1="146.6" y1="392.2" x2="139.6" y2="382.5" stroke="#2D3748" stroke-width="1"/>
+<line x1="136.6" y1="392.0" x2="148.0" y2="383.9" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="151.2" cy="381.5" rx="4.0" ry="4.0" fill="#FFFFFF" stroke="#2D3748" stroke-width="1"/>
+<rect x="489.8" y="392.0" width="140.9" height="68.0" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<rect x="489.8" y="392.0" width="140.9" height="24.0" fill="#E2E8F0" stroke="#2D3748" stroke-width="1"/>
+<text x="560.2" y="408.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">promotion</text>
+<text x="495.8" y="428.0" font-size="8.0" font-weight="bold" text-anchor="start" fill="#4A5568">PK</text>
+<text x="521.8" y="428.5" font-size="8.5" font-weight="bold" text-anchor="start" fill="#2D3748">promotion_key</text>
+<text x="521.8" y="440.5" font-size="8.5" text-anchor="start" fill="#2D3748">promotion_id (natural)</text>
+<text x="521.8" y="452.5" font-size="8.5" text-anchor="start" fill="#2D3748">type, country</text>
+<line x1="512.9" y1="382.4" x2="505.7" y2="391.9" stroke="#2D3748" stroke-width="1"/>
+<line x1="515.7" y1="392.0" x2="504.5" y2="383.5" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="501.3" cy="381.1" rx="4.0" ry="4.0" fill="#FFFFFF" stroke="#2D3748" stroke-width="1"/>
+<text x="204.3" y="126.2" font-size="8.0" text-anchor="middle" fill="#444444">dates</text>
+<text x="348.3" y="147.0" font-size="8.0" text-anchor="middle" fill="#444444">sells</text>
+<text x="448.7" y="126.8" font-size="8.0" text-anchor="middle" fill="#444444">is sold in</text>
+<text x="187.5" y="341.2" font-size="8.0" text-anchor="middle" fill="#444444">buys</text>
+<text x="476.3" y="336.8" font-size="8.0" text-anchor="middle" fill="#444444">applies to</text>
+</g>
+</svg>

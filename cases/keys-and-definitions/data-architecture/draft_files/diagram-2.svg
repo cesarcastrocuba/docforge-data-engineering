@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430.0 561.8" width="430.0pt" height="561.8pt" role="img">
+<title>Diagram</title>
+<desc>Store sales events, online orders and the acquired chain's history are loaded into the sales star. The star feeds the wide store table, the reports and the semantic layer. A weekly extract of the product dimension goes to the merchandising planning tool outside the platform; since version 1.1 it carries natural keys.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="100.0" y1="91.8" x2="100.0" y2="170.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,170.0 96.0,162.0 104.0,162.0" fill="#707070"/>
+<line x1="100.0" y1="270.0" x2="100.0" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,353.0 96.0,345.0 104.0,345.0" fill="#707070"/>
+<line x1="180.0" y1="370.0" x2="270.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="270.0,370.0 262.0,374.0 262.0,366.0" fill="#707070"/>
+<line x1="100.0" y1="387.0" x2="100.0" y2="503.0" stroke="#707070" stroke-width="1"/>
+<polygon points="100.0,503.0 96.0,495.0 104.0,495.0" fill="#707070"/>
+<line x1="330.0" y1="420.0" x2="330.0" y2="498.2" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,498.2 326.0,490.2 334.0,490.2" fill="#707070"/>
+<rect x="20.0" y="48.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Store sales, online</text>
+<text x="100.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">orders, acquired history</text>
+<ellipse cx="100.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Build the</text>
+<text x="100.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">star</text>
+<path d="M 180.0,353.0 L 20.0,353.0 L 20.0,387.0 L 180.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Sales star</text>
+<ellipse cx="330.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Wide</text>
+<text x="330.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">tables and</text>
+<rect x="20.0" y="503.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Reports, semantic layer</text>
+<rect x="250.0" y="498.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="517.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Planning tool: natural</text>
+<text x="330.0" y="531.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">keys</text>
+<text x="142.4" y="133.9" font-size="8.0" text-anchor="middle" fill="#444444">Lines, dimensions</text>
+<text x="142.4" y="314.5" font-size="8.0" text-anchor="middle" fill="#444444">Fact and versions</text>
+<text x="225.0" y="364.0" font-size="8.0" text-anchor="middle" fill="#444444">Nightly</text>
+<text x="120.4" y="448.0" font-size="8.0" text-anchor="middle" fill="#444444">Queries</text>
+<text x="276.6" y="462.1" font-size="8.0" text-anchor="middle" fill="#444444">Weekly product extract</text>
+</g>
+</svg>
