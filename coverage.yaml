@@ -31,19 +31,31 @@ pending:
     - arch-review
     - arch-contract
   diagram_types:
-    - c4-context
+    - account-hierarchy
+    - bars
     - c4-container
-    - deployment
+    - c4-context
     - capability-map
     - class-diagram
     - context-map
+    - decision-tree
+    - deployment
+    - durations
+    - event-flow
+    - fishbone
+    - infra-model
     - layered-view
+    - lineage
     - mindmap
     - module-dependencies
+    - network-map
+    - pipeline
+    - responsibility
+    - star-schema
     - state-machine
     - swimlane
     - units
+    - use-case
     - value-stream
-    - infra-model
   styles: [outline, cloud]
   icon_packs: [aws, azure, concepts, gcp, k8s]
